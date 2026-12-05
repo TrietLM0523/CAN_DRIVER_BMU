@@ -1,0 +1,30 @@
+Reset_Handler () at ../Project_Settings/Startup_Code/startup_S32K144.S:314
+314	    cpsid   i               /* Mask interrupts */
+Loading section .interrupts, size 0x400 lma 0x0
+Loading section .flash_config, size 0x10 lma 0x400
+Loading section .text, size 0x225c lma 0x410
+Loading section .ARM, size 0x8 lma 0x266c
+Loading section .init_array, size 0x8 lma 0x2674
+Loading section .fini_array, size 0x4 lma 0x267c
+Loading section .data, size 0x424 lma 0x2680
+Start address 0x528, load size 10916
+Transfer rate: 4 KB/sec, 779 bytes/write.
+Command Executed successfully: reset
+Hardware assisted breakpoint 1 at 0x12e4: file D:/Workspace/HUST/FPT_Automotive_Course/BMU_CAN_44/src/Board.c, line 18.
+
+Temporary breakpoint 1, Board_SetRgb (color=BOARD_RGB_BLUE) at D:/Workspace/HUST/FPT_Automotive_Course/BMU_CAN_44/src/Board.c:18
+18	    PTD->PSOR = RGB_PINS & ~(uint32_t)color;
+Note: automatically using hardware breakpoints for read-only addresses.
+updateCanLed (ms=10) at D:/Workspace/HUST/FPT_Automotive_Course/BMU_CAN_44/src/Bmu_Sched.c:46
+46	}
+BLUE: millis=10 ready=1 mode=1 bootError=0 PTD_PDOR=0x00018000
+Hardware assisted breakpoint 2 at 0x12e4: file D:/Workspace/HUST/FPT_Automotive_Course/BMU_CAN_44/src/Board.c, line 18.
+
+Temporary breakpoint 2, Board_SetRgb (color=BOARD_RGB_OFF) at D:/Workspace/HUST/FPT_Automotive_Course/BMU_CAN_44/src/Board.c:18
+18	    PTD->PSOR = RGB_PINS & ~(uint32_t)color;
+updateCanLed (ms=500) at D:/Workspace/HUST/FPT_Automotive_Course/BMU_CAN_44/src/Bmu_Sched.c:46
+46	}
+OFF: millis=500 ready=1 mode=1 bootError=0 PTD_PDOR=0x00018001
+$1 = 0
+$2 = 0
+SHA-256 FLASH readback = ELF binary image: 2960A6BD70886E32DC0CA2861446790BE822BF835B2C7B31100052088C850956

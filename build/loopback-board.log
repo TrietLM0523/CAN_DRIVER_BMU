@@ -1,0 +1,39 @@
+Reset_Handler () at D:\Workspace\HUST\FPT_Automotive_Course\S32_VER3.4\Workspace\S32K144_Button_RGB\Project_Settings\Startup_Code\startup_S32K144.S:314
+314	    cpsid   i               /* Mask interrupts */
+Loading section .interrupts, size 0x400 lma 0x0
+Loading section .flash_config, size 0x10 lma 0x400
+Loading section .text, size 0x5208 lma 0x410
+Loading section .ARM, size 0x8 lma 0x5618
+Loading section .init_array, size 0x8 lma 0x5620
+Loading section .fini_array, size 0x4 lma 0x5628
+Loading section .data, size 0x434 lma 0x562c
+Start address 0x528, load size 23136
+Transfer rate: 5 KB/sec, 889 bytes/write.
+Command Executed successfully: reset
+Hardware assisted breakpoint 1 at 0x2cb0: file D:\Workspace\HUST\FPT_Automotive_Course\BMU_CAN_44\tests\test_driver.c, line 363.
+
+Breakpoint 1, main () at D:\Workspace\HUST\FPT_Automotive_Course\BMU_CAN_44\tests\test_driver.c:363
+363	    for (;;) {}
+$1 = 0
+D:\Workspace\HUST\FPT_Automotive_Course\BMU_CAN_44\tests\test_driver.c:352:U01_WriteUninit:PASS
+D:\Workspace\HUST\FPT_Automotive_Course\BMU_CAN_44\tests\test_driver.c:352:U02_InitNull:PASS
+D:\Workspace\HUST\FPT_Automotive_Course\BMU_CAN_44\tests\test_driver.c:352:U03_InitTwice:PASS
+D:\Workspace\HUST\FPT_Automotive_Course\BMU_CAN_44\tests\test_driver.c:352:U04_InitStopped:PASS
+D:\Workspace\HUST\FPT_Automotive_Course\BMU_CAN_44\tests\test_driver.c:353:U05_StartIndication:PASS
+D:\Workspace\HUST\FPT_Automotive_Course\BMU_CAN_44\tests\test_driver.c:353:U06_InvalidSleep:PASS
+D:\Workspace\HUST\FPT_Automotive_Course\BMU_CAN_44\tests\test_driver.c:353:U07_InvalidController:PASS
+D:\Workspace\HUST\FPT_Automotive_Course\BMU_CAN_44\tests\test_driver.c:354:U08_InvalidHth:PASS
+D:\Workspace\HUST\FPT_Automotive_Course\BMU_CAN_44\tests\test_driver.c:354:U09_NullPdu:PASS
+D:\Workspace\HUST\FPT_Automotive_Course\BMU_CAN_44\tests\test_driver.c:354:U10_LongPdu:PASS
+D:\Workspace\HUST\FPT_Automotive_Course\BMU_CAN_44\tests\test_driver.c:354:U11_Busy:PASS
+D:\Workspace\HUST\FPT_Automotive_Course\BMU_CAN_44\tests\test_driver.c:355:U12_LoopbackBytes:PASS
+D:\Workspace\HUST\FPT_Automotive_Course\BMU_CAN_44\tests\test_driver.c:355:U13_TxConfirmation:PASS
+D:\Workspace\HUST\FPT_Automotive_Course\BMU_CAN_44\tests\test_driver.c:355:U14_Filter:PASS
+D:\Workspace\HUST\FPT_Automotive_Course\BMU_CAN_44\tests\test_driver.c:356:U15_ErrorActive:PASS
+D:\Workspace\HUST\FPT_Automotive_Course\BMU_CAN_44\tests\test_driver.c:356:U16_DeinitStarted:PASS
+D:\Workspace\HUST\FPT_Automotive_Course\BMU_CAN_44\tests\test_driver.c:356:configuration:PASS
+
+-----------------------
+17 Tests 0 Failures 0 Ignored 
+OK
+

@@ -1,0 +1,8 @@
+# Keep the three acceptance logs linked at the start of NGHIEM_THU_TV1.md.
+/build/*
+!/build/host.log
+!/build/loopback-board.log
+!/build/bmu-board.log
+
+__pycache__/
+*.pyc
