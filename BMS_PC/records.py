@@ -37,11 +37,12 @@ def reasons(bits):
 
 
 class Report:
-    def __init__(self, root, source, show=False):
+    def __init__(self, root, source, show=False, on_row=None):
         root.mkdir(exist_ok=True, parents=True)
         self.folder = Path(tempfile.mkdtemp(prefix=datetime.now().strftime("%Y%m%d-%H%M%S-"), dir=root))
         self.source = source
         self.show = show
+        self.on_row = on_row
         self.case = ""
         self.counts = {}
         self.results = {}
@@ -71,6 +72,8 @@ class Report:
             totals[event] += 1
         if self.show:
             print(f"{node} {event} {display}", flush=True)
+        if self.on_row is not None:
+            self.on_row(row)
 
     def close(self):
         self.file.close()

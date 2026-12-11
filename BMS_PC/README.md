@@ -2,6 +2,22 @@
 
 Chạy các lệnh dưới đây trong PowerShell tại thư mục `BMS_PC`, với Python 3.10 trở lên. Công cụ đọc lại log khi chưa có board, theo dõi hai cổng UART khi có board và xuất báo cáo HTML/CSV cho từng phiên. Firmware tương thích là target `s32-temperature` của `CAN_LED_Demo/build.py` và project CubeIDE `STM32_Projects/STM32_LED_CAN`. Yêu cầu FR11–FR13, TR6 và TR20 (FPT_BMS.pdf, tài liệu nghiệm thu cũ)
 
+## Bảng điều khiển khi có board
+
+Chạy hai lệnh sau từ `BMS_PC`, hoặc mở `bms_pc.py` trong IDE và chọn **Run** sau khi đã cài thư viện.
+
+```powershell
+python -m pip install -r requirements.txt
+python bms_pc.py gui
+```
+
+1. Chọn cổng **OpenSDA** của S32K144 và cổng **USB–UART** của STM32. Bấm **Quét cổng** nếu vừa cắm adapter, rồi **Kết nối**. Chọn **Chỉ theo dõi BMU** để đọc dữ liệu và điều khiển S32 khi thiếu cổng STM32.
+2. Xem C1–C4 theo V, trạng thái BMU, cờ lỗi, contactor mô phỏng và TEC/REC. Các giá trị được cập nhật theo mẫu BMU. Khi mất mẫu trong 2 giây, dòng trạng thái báo mất dữ liệu và màn hình giữ mẫu cuối cùng.
+3. Bấm **STATUS** để lấy trạng thái. Chọn **adc → Gửi** để đọc biến trở thật hoặc **balanced → Gửi** để mô phỏng bốn cell 3,400 V. Nhật ký hiện phản hồi `OK` của STM32. **RESET** và **START** là lệnh do người vận hành gửi cho BMU.
+4. Chọn **Ngắt kết nối → Mở báo cáo phiên**. Mỗi phiên có `events.csv` và `report.html` trong `runs`. Khi kết thúc một chế độ mô phỏng do GUI đặt, app yêu cầu STM32 trở lại `adc` và ghi phản hồi.
+
+Ngày 11/12/2026, GUI đã đọc BMU thật trên **COM8** và gửi ba lệnh tới CMU qua **CP2102 COM7**, cả ba nhận `OK`. BMU báo bốn cell cùng 3,400 V khi chọn `balanced`; khi về `adc`, mẫu tiếp theo là 2,500 / 3,064 / 3,345 / 4,295 V. Trạng thái FAULT vẫn chốt với OV và UV, contactor mở. [CSV bàn thử](../acceptance/pc-gui-uart/events.csv) · [Báo cáo HTML](../acceptance/pc-gui-uart/report.html)
+
 ## Dùng ngay khi chưa có board
 
 Từ bất kỳ bản sao nào của thư mục này, chạy thử 7 mẫu đi kèm bằng `python bms_pc.py replay`. Ví dụ, tại tick 17.830 ms, C2 đạt 4.300 mV, BMU chuyển FAULT với cờ OV và mở contactor. [Dữ liệu mẫu](example.log)
@@ -56,7 +72,7 @@ Mỗi ca đặt CMU về `balanced`, thu log trong 4 s, gửi RESET và chờ đ
 
 `events.csv` lưu giờ UTC của PC, tick BMU, kịch bản, lệnh gửi, phản hồi, JSON gốc, C1–C4, trạng thái, cờ lỗi, contactor, yêu cầu làm mát, mặt nạ cân bằng, TEC/REC và trạng thái CAN. Lọc `event=TX` để xem lệnh, `SAMPLE` để xem số đo, `FAIL` hoặc `ERROR` để tìm ca trượt hoặc lỗi thu thập. `WARN` của PC khi mất JSON mô tả đường UART; cờ `CAN_LOST` trong mẫu là kết luận của BMU về đường CAN. Mã thoát 0 cho phiên thành công, khác 0 khi có lỗi hoặc ca trượt.
 
-Các phép tự động trên kiểm tra phản ứng chức năng. JSON định kỳ 500 ms chỉ cho biết lúc PC quan sát được trạng thái. Các chỉ tiêu như phản ứng với `0x050` trong 20 ms cần bằng chứng thời gian từ MCU hoặc thiết bị đo. Kịch bản rút SHT35, bus-off vật lý và nghiệm thu hai cổng COM thật cần thực hiện tại bàn.
+Các phép tự động trên kiểm tra phản ứng chức năng. JSON định kỳ 500 ms chỉ cho biết lúc PC quan sát được trạng thái. Các chỉ tiêu như phản ứng với `0x050` trong 20 ms cần bằng chứng thời gian từ MCU hoặc thiết bị đo. Kịch bản rút SHT35 và bus-off vật lý vẫn cần thực hiện tại bàn.
 
 ### Kiểm tra phần mềm PC
 

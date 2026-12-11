@@ -23,13 +23,14 @@
 
 ## Chạy ứng dụng PC
 
-Từ thư mục `FPT_BMS`, chạy ví dụ ngoại tuyến bằng Python 3.10 trở lên.
+Từ thư mục `FPT_BMS`, mở bảng điều khiển bằng Python 3.10 trở lên có Tkinter.
 
 ```powershell
-python BMS_PC/bms_pc.py replay
+python -m pip install -r BMS_PC/requirements.txt
+python BMS_PC/bms_pc.py gui
 ```
 
-Khi có hai cổng UART, cài `python -m pip install -r BMS_PC/requirements.txt` và mở `python BMS_PC/bms_pc.py live --bmu COM8 --cmu COM9`. Thay số COM bằng cổng OpenSDA và USB-TTL thực tế. [Hướng dẫn đọc log và chạy test](BMS_PC/README.md)
+Chọn **OpenSDA** cho BMU và **USB–UART** cho CMU, rồi nhấn **Kết nối**. Bàn thử ngày 11/12/2026 dùng **COM8** và **COM7**. Có thể chọn **Chỉ theo dõi BMU** khi thiếu adapter của STM32. Khi chưa có board, chạy `python BMS_PC/bms_pc.py replay` để đọc log mẫu. [Hướng dẫn app](BMS_PC/README.md) · [Phiên GUI trên hai board](acceptance/pc-gui-uart/report.html)
 
 ## Thành phần đi kèm
 

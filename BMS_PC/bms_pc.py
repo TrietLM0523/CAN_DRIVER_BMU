@@ -1,6 +1,6 @@
 """BMS bench console, dual-UART test runner and offline report generator."""
 import argparse
-from contextlib import ExitStack
+from contextlib import ExitStack, contextmanager
 from pathlib import Path
 import queue
 import sys
@@ -40,7 +40,9 @@ def expected(case, data):
 
 class Bench:
     def __init__(self, bmu, cmu, report, clock=time.monotonic, sleep=time.sleep):
-        self.ports = {"BMU": bmu, "CMU": cmu}
+        self.ports = {"BMU": bmu}
+        if cmu is not None:
+            self.ports["CMU"] = cmu
         self.buffers = {node: bytearray() for node in self.ports}
         self.clock, self.sleep, self.report = clock, sleep, report
         self.last_sample = clock()
@@ -51,6 +53,8 @@ class Bench:
     def poll(self, nodes=("BMU", "CMU")):
         events = []
         for node in nodes:
+            if node not in self.ports:
+                continue
             port = self.ports[node]
             chunk = port.read(8192)  # Both ports use timeout=0.
             if not chunk:
@@ -192,22 +196,22 @@ def interactive(bench):
         print("bmu " + "|".join(BMU_COMMANDS) + " ; cmu " + "|".join(CMU_COMMANDS) + " ; quit")
 
 
-def serial_session(args, report):
+@contextmanager
+def open_bench(bmu_name, cmu_name, report):
     try:
         import serial
     except ImportError as exc:
         raise ValueError("Cần pyserial để dùng UART. Chạy python -m pip install -r requirements.txt") from exc
-    if args.bmu.casefold() == args.cmu.casefold():
+    if cmu_name and bmu_name.casefold() == cmu_name.casefold():
         raise ValueError("Chọn hai cổng riêng cho BMU và CMU")
     with ExitStack() as ports:
-        bmu, cmu = [ports.enter_context(serial.Serial(name, 115200, timeout=0, write_timeout=1))
-                    for name in (args.bmu, args.cmu)]
+        def open_port(name):
+            return ports.enter_context(serial.Serial(name, 115200, timeout=0, write_timeout=1))
+        bmu = open_port(bmu_name)
+        cmu = open_port(cmu_name) if cmu_name else None
         bench = Bench(bmu, cmu, report)
         try:
-            if args.action == "suite":
-                suite(bench, args.cases, args.repeat)
-            else:
-                interactive(bench)
+            yield bench
         finally:
             active_case = report.case
             try:
@@ -218,9 +222,19 @@ def serial_session(args, report):
                 report.case = active_case
 
 
+def serial_session(args, report):
+    with open_bench(args.bmu, args.cmu, report) as bench:
+        if args.action == "suite":
+            suite(bench, args.cases, args.repeat)
+        else:
+            interactive(bench)
+
+
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     modes = parser.add_subparsers(dest="action", required=True)
+    gui = modes.add_parser("gui", help="Mở bảng điều khiển BMS")
+    gui.add_argument("--out", type=Path, default=Path(__file__).resolve().parent / "runs")
     for name in ("replay", "live", "suite"):
         p = modes.add_parser(name)
         p.add_argument("--out", type=Path, default=Path(__file__).resolve().parent / "runs",
@@ -233,7 +247,12 @@ def main(argv=None):
         if name == "suite":
             p.add_argument("--cases", nargs="+", choices=CASES, default=CASES)
             p.add_argument("--repeat", type=int, default=1)
-    args = parser.parse_args(argv)
+    if argv is None:
+        argv = sys.argv[1:]
+    args = parser.parse_args(argv or ["gui"])
+    if args.action == "gui":
+        from bms_gui import run_gui
+        return run_gui(args.out)
     if args.action == "suite" and args.repeat < 1:
         parser.error("--repeat must be positive")
     offline = args.action == "replay"
@@ -263,5 +282,6 @@ def main(argv=None):
 
 
 if __name__ == "__main__":
-    sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+    if sys.stdout is not None:
+        sys.stdout.reconfigure(encoding="utf-8", errors="replace")
     raise SystemExit(main())
