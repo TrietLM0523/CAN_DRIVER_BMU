@@ -1,0 +1,2 @@
+﻿PASS voltage boundaries, hysteresis, imbalance, U20, low voltage, latch, buttons, timeout, E2E, temperature and sensor faults
+PASS: 0x110 known-byte and CRC vector; all 4096 codes in each cell position.

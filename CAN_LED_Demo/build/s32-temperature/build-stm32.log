@@ -1,0 +1,8 @@
+﻿15:28:38 **** Clean-only build of configuration Debug for project STM32_LED_CAN ****
+15:28:38 Build Finished. 0 errors, 0 warnings. (took 207ms)
+15:28:39 **** Clean-only build of configuration Debug for project STM32_LED_CAN ****
+15:28:39 Build Finished. 0 errors, 0 warnings. (took 154ms)
+15:28:39 **** Build of configuration Debug for project STM32_LED_CAN ****
+   text	   data	    bss	    dec	    hex	filename
+  23260	     92	   3460	  26812	   68bc	STM32_LED_CAN.elf
+15:28:41 Build Finished. 0 errors, 0 warnings. (took 1s.656ms)

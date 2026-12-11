@@ -1,0 +1,67 @@
+Reset_Handler () at D:\Workspace\HUST\FPT_Automotive_Course\S32_VER3.4\Workspace\S32K144_Button_RGB\Project_Settings\Startup_Code\startup_S32K144.S:314
+314	    cpsid   i               /* Mask interrupts */
+Hardware assisted breakpoint 1 at 0x8ac: file D:\Workspace\HUST\FPT_Automotive_Course\BMU_CAN_44\src\Board.c, line 18.
+
+Temporary breakpoint 1, Board_SetRgb (color=BOARD_RGB_RED) at D:\Workspace\HUST\FPT_Automotive_Course\BMU_CAN_44\src\Board.c:18
+18	    PTD->PSOR = RGB_PINS & ~(uint32_t)color;
+Note: automatically using hardware breakpoints for read-only addresses.
+CanIf_RxIndication (mb=0x20006f7c, pdu=0x20006f70) at D:\Workspace\HUST\FPT_Automotive_Course\CAN_LED_Demo\s32k144\main.c:39
+39	    nextColor = (nextColor + 1u) % 3u;
+S32 rx=1 id=0x110 dlc=1 byte=0x26 RED active=0x08000 tick=656
+Hardware assisted breakpoint 2 at 0x8ac: file D:\Workspace\HUST\FPT_Automotive_Course\BMU_CAN_44\src\Board.c, line 18.
+
+Temporary breakpoint 2, Board_SetRgb (color=BOARD_RGB_GREEN) at D:\Workspace\HUST\FPT_Automotive_Course\BMU_CAN_44\src\Board.c:18
+18	    PTD->PSOR = RGB_PINS & ~(uint32_t)color;
+CanIf_RxIndication (mb=0x20006f7c, pdu=0x20006f70) at D:\Workspace\HUST\FPT_Automotive_Course\CAN_LED_Demo\s32k144\main.c:39
+39	    nextColor = (nextColor + 1u) % 3u;
+S32 rx=2 id=0x110 dlc=1 byte=0x27 GREEN active=0x10000 tick=1516
+Hardware assisted breakpoint 3 at 0x8ac: file D:\Workspace\HUST\FPT_Automotive_Course\BMU_CAN_44\src\Board.c, line 18.
+
+Temporary breakpoint 3, Board_SetRgb (color=BOARD_RGB_BLUE) at D:\Workspace\HUST\FPT_Automotive_Course\BMU_CAN_44\src\Board.c:18
+18	    PTD->PSOR = RGB_PINS & ~(uint32_t)color;
+CanIf_RxIndication (mb=0x20006f7c, pdu=0x20006f70) at D:\Workspace\HUST\FPT_Automotive_Course\CAN_LED_Demo\s32k144\main.c:39
+39	    nextColor = (nextColor + 1u) % 3u;
+S32 rx=3 id=0x110 dlc=1 byte=0x28 BLUE active=0x00001 tick=2391
+Hardware assisted breakpoint 4 at 0x8ac: file D:\Workspace\HUST\FPT_Automotive_Course\BMU_CAN_44\src\Board.c, line 18.
+
+Temporary breakpoint 4, Board_SetRgb (color=BOARD_RGB_RED) at D:\Workspace\HUST\FPT_Automotive_Course\BMU_CAN_44\src\Board.c:18
+18	    PTD->PSOR = RGB_PINS & ~(uint32_t)color;
+CanIf_RxIndication (mb=0x20006f7c, pdu=0x20006f70) at D:\Workspace\HUST\FPT_Automotive_Course\CAN_LED_Demo\s32k144\main.c:39
+39	    nextColor = (nextColor + 1u) % 3u;
+S32 rx=4 id=0x110 dlc=1 byte=0x29 RED active=0x08000 tick=3271
+Hardware assisted breakpoint 5 at 0x1d4e: file D:\Workspace\HUST\FPT_Automotive_Course\CAN_LED_Demo\s32k144\main.c, line 49.
+
+Temporary breakpoint 5, CanIf_TxConfirmation (handle=41 ')') at D:\Workspace\HUST\FPT_Automotive_Course\CAN_LED_Demo\s32k144\main.c:49
+49	    S32Led.lastConfirmedHandle = handle;
+0x000012f8 in Can_MainFunction_Write () at D:\Workspace\HUST\FPT_Automotive_Course\BMU_CAN_44\src\Can.c:221
+221	        CanIf_TxConfirmation(handle);
+S32 echo handle=0x29 txConfirmed=4 dropped=0 busOff=0
+      -------------------------------------------------------------------
+                       STM32CubeProgrammer v2.23.0                  
+      -------------------------------------------------------------------
+
+ST-LINK SN  : 37FF71064E5734361B391243
+ST-LINK FW  : V2J48S7
+Board       : --
+Voltage     : 3.22V
+SWD freq    : 950 KHz
+Connect mode: Under Reset
+Reset mode  : Hardware reset
+Device ID   : 0x410
+Revision ID : Rev X
+Device name : STM32F101/F102/F103 Medium-density
+NVM size    : 64 KBytes
+Device type : MCU
+Device CPU  : Cortex-M3
+BL Version  : --
+
+Core halted
+
+Reading 32-bit memory content
+  Size          : 32 Bytes
+  Address:      : 0x20000320
+0x20000320 : 00000029 00000200 00000001 00000029
+0x20000330 : 00000000 00000000 0000002A 00000000
+Core run
+S32 RGB GPIO and frame checks = 1
+STM32 Peer_Rx200 count=41 id=0x200 dlc=1 data[0]=0x29. Matched final S32 echo.

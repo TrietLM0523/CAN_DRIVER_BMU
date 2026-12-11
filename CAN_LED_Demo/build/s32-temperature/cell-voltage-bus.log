@@ -1,0 +1,43 @@
+2026-12-08 | Real STM32F103C8 and S32K144EVB, 500 kbit/s CAN
+STM32CubeIDE headless -import STM32_Projects/STM32_LED_CAN -cleanBuild STM32_LED_CAN/Debug
+15:31:41 Build Finished. 0 errors, 0 warnings. (took 600ms)
+15:31:42 Build Finished. 0 errors, 0 warnings. (took 179ms)
+19120	     92	   3260	  22472	   57c8	STM32_LED_CAN.elf
+15:31:46 Build Finished. 0 errors, 0 warnings. (took 4s.26ms)
+python CAN_LED_Demo/build.py s32-temperature
+STM32_Programmer_CLI -c port=SWD freq=1000 mode=UR reset=HWrst -d STM32_Projects/STM32_LED_CAN/Debug/STM32_LED_CAN.elf -v -rst
+Voltage     : 3.21V
+Address       : 0x08000000
+Download verified successfully
+PEmicro OpenSDA: GDB load, monitor reset, dump of programmed flash and section comparison
+Checksum Verification Successful. (Cumulative CRC-16=$B1DF)
+S32 flash readback == ELF, sections: [('.interrupts', 1024), ('.flash_config', 16), ('.text', 8496), ('.ARM', 8), ('.init_array', 8), ('.fini_array', 4), ('.data', 1068)]
+SHA256 STM32_Projects\STM32_LED_CAN\Debug\STM32_LED_CAN.elf 6c49eacacae171f4a963734be09f03969bf34694b648412d0801e885006d7bf1
+SHA256 CAN_LED_Demo\build\s32-temperature\s32-temperature.elf e952067278717a257d08205d379ba0ae6f584c9c85805d9a334e2a97ccd8d2fe
+
+STM32 debugger, breakpoint at successful CAN mailbox submission; pin mV assumes VDDA = 3300 mV.
+$1 = {raw = {2030, 2041, 2035, 2012}, pinMv = {1636, 1645, 1640, 1621}, cellMv = {3392, 3397, 3395, 3384}, samples = 20, errors = 0, active = true, valid = true}
+$4 = {count = 43, id = 512, dlc = 8, data = "\002\000\000\000V\000\005G"}
+$5 = {temperature_centi_c = 2379, humidity_centi_pct = 4447, updated_ms = 1521, status = CMU_ENV_OK, crc_errors = 0 '\000'}
+$6 = OLED_IDLE
+STM raw=2030/2041/2035/2012 pin_mV=1636/1645/1640/1621 sim_mV=3392/3397/3395/3384 ms=1901
+OLED framebuffer: C1 3.392V  C2 3.398V
+OLED framebuffer: C3 3.395V  C4 3.384V
+
+S32 receiver, hardware breakpoints after decoding. CPU time stops between breakpoints.
+BUS id=0x110 hrh=1 dlc=8 ms=91 n=1 mv=3392/3397/3395/3384 counter=5
+0x2000007c <BmuCells+8>:	0x95	0x89	0x5d	0x95	0xb9	0x50	0x05	0xf6
+BUS id=0x110 hrh=1 dlc=8 ms=131 n=2 mv=3391/3397/3395/3384 counter=7
+0x2000007c <BmuCells+8>:	0x95	0x79	0x5d	0x95	0xb9	0x50	0x07	0x00
+BUS id=0x110 hrh=1 dlc=8 ms=176 n=3 mv=3391/3397/3395/3384 counter=9
+0x2000007c <BmuCells+8>:	0x95	0x79	0x5d	0x95	0xb9	0x50	0x09	0xa6
+BUS id=0x110 hrh=1 dlc=8 ms=221 n=4 mv=3393/3397/3395/3384 counter=11
+0x2000007c <BmuCells+8>:	0x95	0x99	0x5d	0x95	0xb9	0x50	0x0b	0x44
+All four payloads cross-checked independently against SAE J1850 CRC and 12-bit MSB-first unpack.
+
+Uninterrupted run after debugger reset; RAM read back on next attach (before startup clears .bss).
+RUN ms=31277 cellRxMs=31201 cellRx=312 envRxMs=30901 envRx=62 bmuTxOk=313 busOff=0 warn=0 TEC=0 REC=0
+$1 = {3387, 3393, 3387, 3377}
+
+Host: gcc -std=c11 -Wall -Wextra -Werror -ISTM32_Projects/STM32_LED_CAN/Core/Inc CAN_LED_Demo/tests/test_cell_can.c -o <temp>/fpt-test-cell-can.exe
+PASS: 0x110 known-byte and CRC vector; all 4096 codes in each cell position.

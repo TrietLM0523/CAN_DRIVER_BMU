@@ -1,0 +1,565 @@
+2026-12-10 | Two real ECUs, COM8 and ST-LINK. First acquisition.
+PASS establish initial latched fault 
+{"ms":1830,"state":6,"flags":4,"closed":0,"fan":100,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS reset to STANDBY 
+{"ms":6330,"state":2,"flags":0,"closed":0,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS precharge to closed 
+{"ms":7330,"state":4,"flags":0,"closed":1,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS 90% RH 
+{"ms":8330,"state":5,"flags":128,"closed":1,"fan":50,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS C2 balance mask 
+{"ms":9830,"state":5,"flags":32,"closed":1,"fan":0,"balance":2,"tec":0,"rec":0,"can":0,"mv":[3400,3510,3400,3400]}
+PASS C2 high fault 
+{"ms":17830,"state":6,"flags":1,"closed":0,"fan":100,"balance":2,"tec":0,"rec":0,"can":0,"mv":[3400,4300,3400,3400]}
+PASS unsafe RESET rejected 
+{"ms":18330,"state":6,"flags":1,"closed":0,"fan":100,"balance":2,"tec":0,"rec":0,"can":0,"mv":[3400,4300,3400,3400]}
+PASS reset to STANDBY 
+{"ms":22830,"state":2,"flags":0,"closed":0,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS C2 low fault 
+{"ms":29830,"state":6,"flags":2,"closed":0,"fan":100,"balance":13,"tec":0,"rec":0,"can":0,"mv":[3400,2740,3400,3400]}
+PASS reset to STANDBY 
+{"ms":34330,"state":2,"flags":0,"closed":0,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS 60 C fault 
+{"ms":34830,"state":6,"flags":4,"closed":0,"fan":100,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS reset to STANDBY 
+{"ms":39330,"state":2,"flags":0,"closed":0,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS closed before fault injection 
+{"ms":40330,"state":4,"flags":0,"closed":1,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS 1 missing 
+{"ms":41330,"state":6,"flags":16,"closed":0,"fan":100,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS reset to STANDBY 
+{"ms":45830,"state":2,"flags":0,"closed":0,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS closed before fault injection 
+{"ms":46830,"state":4,"flags":0,"closed":1,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS 1 crc 
+{"ms":47830,"state":6,"flags":80,"closed":0,"fan":100,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS reset to STANDBY 
+{"ms":52330,"state":2,"flags":0,"closed":0,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS closed before fault injection 
+{"ms":53330,"state":4,"flags":0,"closed":1,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS 1 replay 
+{"ms":54330,"state":6,"flags":80,"closed":0,"fan":100,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS reset to STANDBY 
+{"ms":58830,"state":2,"flags":0,"closed":0,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS closed before fault injection 
+{"ms":59830,"state":4,"flags":0,"closed":1,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS 1 invalid 
+{"ms":60330,"state":6,"flags":10,"closed":0,"fan":100,"balance":13,"tec":0,"rec":0,"can":0,"mv":[3400,1000,3400,3400]}
+PASS reset to STANDBY 
+{"ms":64830,"state":2,"flags":0,"closed":0,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS closed before fault injection 
+{"ms":65830,"state":4,"flags":0,"closed":1,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS 1 short 
+{"ms":66330,"state":6,"flags":16,"closed":0,"fan":100,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS reset to STANDBY 
+{"ms":70830,"state":2,"flags":0,"closed":0,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS closed before fault injection 
+{"ms":71830,"state":4,"flags":0,"closed":1,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS 1 sensor 
+{"ms":73830,"state":6,"flags":8,"closed":0,"fan":100,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS reset to STANDBY 
+{"ms":78330,"state":2,"flags":0,"closed":0,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS closed before fault injection 
+{"ms":79330,"state":4,"flags":0,"closed":1,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS 1 alarm 
+{"ms":79830,"state":6,"flags":8,"closed":0,"fan":100,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS reset to STANDBY 
+{"ms":84330,"state":2,"flags":0,"closed":0,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS closed before listen-only 
+{"ms":85330,"state":4,"flags":0,"closed":1,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS 1 listen-only, missing ACK 
+{"ms":85830,"state":6,"flags":16,"closed":0,"fan":100,"balance":0,"tec":128,"rec":0,"can":1,"mv":[3400,3400,3400,3400]}
+PASS reset to STANDBY 
+{"ms":90330,"state":2,"flags":0,"closed":0,"fan":0,"balance":0,"tec":75,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS closed before fault injection 
+{"ms":91330,"state":4,"flags":0,"closed":1,"fan":0,"balance":0,"tec":63,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS 2 missing 
+{"ms":91830,"state":6,"flags":16,"closed":0,"fan":100,"balance":0,"tec":57,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS reset to STANDBY 
+{"ms":96330,"state":2,"flags":0,"closed":0,"fan":0,"balance":0,"tec":3,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS closed before fault injection 
+{"ms":97330,"state":4,"flags":0,"closed":1,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS 2 crc 
+{"ms":97830,"state":6,"flags":80,"closed":0,"fan":100,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS reset to STANDBY 
+{"ms":102330,"state":2,"flags":0,"closed":0,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS closed before fault injection 
+{"ms":103330,"state":4,"flags":0,"closed":1,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS 2 replay 
+{"ms":103830,"state":6,"flags":80,"closed":0,"fan":100,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS reset to STANDBY 
+{"ms":108330,"state":2,"flags":0,"closed":0,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS closed before fault injection 
+{"ms":109330,"state":4,"flags":0,"closed":1,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS 2 invalid 
+{"ms":109830,"state":6,"flags":10,"closed":0,"fan":100,"balance":13,"tec":0,"rec":0,"can":0,"mv":[3400,1000,3400,3400]}
+PASS reset to STANDBY 
+{"ms":114330,"state":2,"flags":0,"closed":0,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS closed before fault injection 
+{"ms":115330,"state":4,"flags":0,"closed":1,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS 2 short 
+{"ms":115830,"state":6,"flags":16,"closed":0,"fan":100,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS reset to STANDBY 
+{"ms":120330,"state":2,"flags":0,"closed":0,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS closed before fault injection 
+{"ms":121330,"state":4,"flags":0,"closed":1,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS 2 sensor 
+{"ms":123330,"state":6,"flags":8,"closed":0,"fan":100,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS reset to STANDBY 
+{"ms":127830,"state":2,"flags":0,"closed":0,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS closed before fault injection 
+{"ms":128830,"state":4,"flags":0,"closed":1,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS 2 alarm 
+{"ms":129330,"state":6,"flags":8,"closed":0,"fan":100,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS reset to STANDBY 
+{"ms":133830,"state":2,"flags":0,"closed":0,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS closed before listen-only 
+{"ms":134830,"state":4,"flags":0,"closed":1,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS 2 listen-only, missing ACK {"ms":135830,"state":6,"flags":16,"closed":0,"fan":100,"balance":0,"tec":128,"rec":0,"c
+an":1,"mv":[3400,3400,3400,3400]}
+PASS reset to STANDBY 
+{"ms":140330,"state":2,"flags":0,"closed":0,"fan":0,"balance":0,"tec":74,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS closed before fault injection 
+{"ms":141330,"state":4,"flags":0,"closed":1,"fan":0,"balance":0,"tec":62,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS 3 missing 
+{"ms":141830,"state":6,"flags":16,"closed":0,"fan":100,"balance":0,"tec":56,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS reset to STANDBY 
+{"ms":146330,"state":2,"flags":0,"closed":0,"fan":0,"balance":0,"tec":2,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS closed before fault injection 
+{"ms":147330,"state":4,"flags":0,"closed":1,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS 3 crc 
+{"ms":147830,"state":6,"flags":80,"closed":0,"fan":100,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS reset to STANDBY 
+{"ms":152330,"state":2,"flags":0,"closed":0,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS closed before fault injection 
+{"ms":153330,"state":4,"flags":0,"closed":1,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS 3 replay 
+{"ms":153830,"state":6,"flags":80,"closed":0,"fan":100,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS reset to STANDBY 
+{"ms":158330,"state":2,"flags":0,"closed":0,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS closed before fault injection 
+{"ms":159330,"state":4,"flags":0,"closed":1,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS 3 invalid 
+{"ms":159830,"state":6,"flags":10,"closed":0,"fan":100,"balance":13,"tec":0,"rec":0,"can":0,"mv":[3400,1000,3400,3400]}
+PASS reset to STANDBY 
+{"ms":164330,"state":2,"flags":0,"closed":0,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS closed before fault injection 
+{"ms":165330,"state":4,"flags":0,"closed":1,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS 3 short 
+{"ms":165830,"state":6,"flags":16,"closed":0,"fan":100,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS reset to STANDBY 
+{"ms":170330,"state":2,"flags":0,"closed":0,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS closed before fault injection 
+{"ms":171330,"state":4,"flags":0,"closed":1,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS 3 sensor 
+{"ms":173330,"state":6,"flags":8,"closed":0,"fan":100,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS reset to STANDBY 
+{"ms":177830,"state":2,"flags":0,"closed":0,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS closed before fault injection 
+{"ms":178830,"state":4,"flags":0,"closed":1,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS 3 alarm 
+{"ms":179330,"state":6,"flags":8,"closed":0,"fan":100,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS reset to STANDBY 
+{"ms":183830,"state":2,"flags":0,"closed":0,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS closed before listen-only 
+{"ms":184830,"state":4,"flags":0,"closed":1,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS 3 listen-only, missing ACK {"ms":185330,"state":6,"flags":16,"closed":0,"fan":100,"balance":0,"tec":128,"rec":0,"c
+an":1,"mv":[3400,3400,3400,3400]}
+PASS reset to STANDBY 
+{"ms":189830,"state":2,"flags":0,"closed":0,"fan":0,"balance":0,"tec":74,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS closed before fault injection 
+{"ms":190830,"state":4,"flags":0,"closed":1,"fan":0,"balance":0,"tec":62,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS 4 missing 
+{"ms":191830,"state":6,"flags":16,"closed":0,"fan":100,"balance":0,"tec":50,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS reset to STANDBY 
+{"ms":196330,"state":2,"flags":0,"closed":0,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS closed before fault injection 
+{"ms":197330,"state":4,"flags":0,"closed":1,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS 4 crc 
+{"ms":197830,"state":6,"flags":80,"closed":0,"fan":100,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS reset to STANDBY 
+{"ms":202330,"state":2,"flags":0,"closed":0,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS closed before fault injection 
+{"ms":203330,"state":4,"flags":0,"closed":1,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS 4 replay 
+{"ms":204330,"state":6,"flags":80,"closed":0,"fan":100,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS reset to STANDBY 
+{"ms":208830,"state":2,"flags":0,"closed":0,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS closed before fault injection 
+{"ms":209830,"state":4,"flags":0,"closed":1,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS 4 invalid 
+{"ms":210330,"state":6,"flags":10,"closed":0,"fan":100,"balance":13,"tec":0,"rec":0,"can":0,"mv":[3400,1000,3400,3400]}
+PASS reset to STANDBY 
+{"ms":214830,"state":2,"flags":0,"closed":0,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS closed before fault injection 
+{"ms":215830,"state":4,"flags":0,"closed":1,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS 4 short 
+{"ms":216330,"state":6,"flags":16,"closed":0,"fan":100,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS reset to STANDBY 
+{"ms":220830,"state":2,"flags":0,"closed":0,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS closed before fault injection 
+{"ms":221830,"state":4,"flags":0,"closed":1,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS 4 sensor 
+{"ms":223830,"state":6,"flags":8,"closed":0,"fan":100,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS reset to STANDBY 
+{"ms":228330,"state":2,"flags":0,"closed":0,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS closed before fault injection 
+{"ms":229330,"state":4,"flags":0,"closed":1,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS 4 alarm 
+{"ms":229830,"state":6,"flags":8,"closed":0,"fan":100,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS reset to STANDBY 
+{"ms":234330,"state":2,"flags":0,"closed":0,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS closed before listen-only 
+{"ms":235330,"state":4,"flags":0,"closed":1,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS 4 listen-only, missing ACK {"ms":235830,"state":6,"flags":16,"closed":0,"fan":100,"balance":0,"tec":128,"rec":0,"c
+an":1,"mv":[3400,3400,3400,3400]}
+PASS reset to STANDBY 
+{"ms":240330,"state":2,"flags":0,"closed":0,"fan":0,"balance":0,"tec":74,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS closed before fault injection 
+{"ms":241330,"state":4,"flags":0,"closed":1,"fan":0,"balance":0,"tec":62,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS 5 missing 
+{"ms":241830,"state":6,"flags":16,"closed":0,"fan":100,"balance":0,"tec":56,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS reset to STANDBY 
+{"ms":246330,"state":2,"flags":0,"closed":0,"fan":0,"balance":0,"tec":2,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS closed before fault injection 
+{"ms":247330,"state":4,"flags":0,"closed":1,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS 5 crc 
+{"ms":247830,"state":6,"flags":80,"closed":0,"fan":100,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS reset to STANDBY 
+{"ms":252330,"state":2,"flags":0,"closed":0,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS closed before fault injection 
+{"ms":253330,"state":4,"flags":0,"closed":1,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS 5 replay 
+{"ms":254330,"state":6,"flags":80,"closed":0,"fan":100,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS reset to STANDBY 
+{"ms":258830,"state":2,"flags":0,"closed":0,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS closed before fault injection 
+{"ms":259830,"state":4,"flags":0,"closed":1,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS 5 invalid 
+{"ms":260330,"state":6,"flags":10,"closed":0,"fan":100,"balance":13,"tec":0,"rec":0,"can":0,"mv":[3400,1000,3400,3400]}
+PASS reset to STANDBY 
+{"ms":264830,"state":2,"flags":0,"closed":0,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS closed before fault injection 
+{"ms":265830,"state":4,"flags":0,"closed":1,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS 5 short 
+{"ms":266830,"state":6,"flags":16,"closed":0,"fan":100,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS reset to STANDBY 
+{"ms":271330,"state":2,"flags":0,"closed":0,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS closed before fault injection 
+{"ms":272330,"state":4,"flags":0,"closed":1,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS 5 sensor 
+{"ms":274330,"state":6,"flags":8,"closed":0,"fan":100,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS reset to STANDBY 
+{"ms":278830,"state":2,"flags":0,"closed":0,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS closed before fault injection 
+{"ms":279830,"state":4,"flags":0,"closed":1,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS 5 alarm 
+{"ms":280330,"state":6,"flags":8,"closed":0,"fan":100,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS reset to STANDBY 
+{"ms":284830,"state":2,"flags":0,"closed":0,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS closed before listen-only 
+{"ms":285830,"state":4,"flags":0,"closed":1,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS 5 listen-only, missing ACK {"ms":286830,"state":6,"flags":16,"closed":0,"fan":100,"balance":0,"tec":128,"rec":0,"c
+an":1,"mv":[3400,3400,3400,3400]}
+PASS reset to STANDBY 
+{"ms":291330,"state":2,"flags":0,"closed":0,"fan":0,"balance":0,"tec":75,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS closed before fault injection 
+{"ms":292330,"state":4,"flags":0,"closed":1,"fan":0,"balance":0,"tec":63,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS 6 missing 
+{"ms":293330,"state":6,"flags":16,"closed":0,"fan":100,"balance":0,"tec":51,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS reset to STANDBY 
+{"ms":297830,"state":2,"flags":0,"closed":0,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS closed before fault injection 
+{"ms":298830,"state":4,"flags":0,"closed":1,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS 6 crc 
+{"ms":299830,"state":6,"flags":80,"closed":0,"fan":100,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS reset to STANDBY 
+{"ms":304330,"state":2,"flags":0,"closed":0,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS closed before fault injection 
+{"ms":305330,"state":4,"flags":0,"closed":1,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS 6 replay 
+{"ms":306330,"state":6,"flags":80,"closed":0,"fan":100,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS reset to STANDBY 
+{"ms":310830,"state":2,"flags":0,"closed":0,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS closed before fault injection 
+{"ms":311830,"state":4,"flags":0,"closed":1,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS 6 invalid 
+{"ms":312330,"state":6,"flags":8,"closed":0,"fan":100,"balance":13,"tec":0,"rec":0,"can":0,"mv":[3400,1000,3400,3400]}
+PASS reset to STANDBY 
+{"ms":316830,"state":2,"flags":0,"closed":0,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS closed before fault injection 
+{"ms":317830,"state":4,"flags":0,"closed":1,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS 6 short 
+{"ms":318830,"state":6,"flags":16,"closed":0,"fan":100,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS reset to STANDBY 
+{"ms":323330,"state":2,"flags":0,"closed":0,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS closed before fault injection 
+{"ms":324330,"state":4,"flags":0,"closed":1,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS 6 sensor 
+{"ms":325830,"state":6,"flags":8,"closed":0,"fan":100,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS reset to STANDBY 
+{"ms":330330,"state":2,"flags":0,"closed":0,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS closed before fault injection 
+{"ms":331330,"state":4,"flags":0,"closed":1,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS 6 alarm 
+{"ms":331830,"state":6,"flags":8,"closed":0,"fan":100,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS reset to STANDBY 
+{"ms":336330,"state":2,"flags":0,"closed":0,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS closed before listen-only 
+{"ms":337330,"state":4,"flags":0,"closed":1,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS 6 listen-only, missing ACK {"ms":338330,"state":6,"flags":16,"closed":0,"fan":100,"balance":0,"tec":128,"rec":0,"c
+an":1,"mv":[3400,3400,3400,3400]}
+PASS reset to STANDBY 
+{"ms":342830,"state":2,"flags":0,"closed":0,"fan":0,"balance":0,"tec":75,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS closed before fault injection 
+{"ms":343830,"state":4,"flags":0,"closed":1,"fan":0,"balance":0,"tec":63,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS 7 missing 
+{"ms":344830,"state":6,"flags":16,"closed":0,"fan":100,"balance":0,"tec":51,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS reset to STANDBY 
+{"ms":349330,"state":2,"flags":0,"closed":0,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS closed before fault injection 
+{"ms":350330,"state":4,"flags":0,"closed":1,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS 7 crc 
+{"ms":351330,"state":6,"flags":80,"closed":0,"fan":100,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS reset to STANDBY 
+{"ms":355830,"state":2,"flags":0,"closed":0,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS closed before fault injection 
+{"ms":356830,"state":4,"flags":0,"closed":1,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS 7 replay 
+{"ms":357830,"state":6,"flags":80,"closed":0,"fan":100,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS reset to STANDBY 
+{"ms":362330,"state":2,"flags":0,"closed":0,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS closed before fault injection 
+{"ms":363330,"state":4,"flags":0,"closed":1,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS 7 invalid 
+{"ms":363830,"state":6,"flags":10,"closed":0,"fan":100,"balance":13,"tec":0,"rec":0,"can":0,"mv":[3400,1000,3400,3400]}
+PASS reset to STANDBY 
+{"ms":368330,"state":2,"flags":0,"closed":0,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS closed before fault injection 
+{"ms":369330,"state":4,"flags":0,"closed":1,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS 7 short 
+{"ms":370330,"state":6,"flags":16,"closed":0,"fan":100,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS reset to STANDBY 
+{"ms":374830,"state":2,"flags":0,"closed":0,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS closed before fault injection 
+{"ms":375830,"state":4,"flags":0,"closed":1,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS 7 sensor 
+{"ms":377830,"state":6,"flags":8,"closed":0,"fan":100,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS reset to STANDBY 
+{"ms":382330,"state":2,"flags":0,"closed":0,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS closed before fault injection 
+{"ms":383330,"state":4,"flags":0,"closed":1,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS 7 alarm 
+{"ms":383830,"state":6,"flags":8,"closed":0,"fan":100,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS reset to STANDBY 
+{"ms":388330,"state":2,"flags":0,"closed":0,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS closed before listen-only 
+{"ms":389330,"state":4,"flags":0,"closed":1,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS 7 listen-only, missing ACK {"ms":390330,"state":6,"flags":16,"closed":0,"fan":100,"balance":0,"tec":128,"rec":0,"c
+an":1,"mv":[3400,3400,3400,3400]}
+PASS reset to STANDBY 
+{"ms":394830,"state":2,"flags":0,"closed":0,"fan":0,"balance":0,"tec":75,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS closed before fault injection 
+{"ms":395830,"state":4,"flags":0,"closed":1,"fan":0,"balance":0,"tec":63,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS 8 missing 
+{"ms":396830,"state":6,"flags":16,"closed":0,"fan":100,"balance":0,"tec":51,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS reset to STANDBY 
+{"ms":401330,"state":2,"flags":0,"closed":0,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS closed before fault injection 
+{"ms":402330,"state":4,"flags":0,"closed":1,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS 8 crc 
+{"ms":403330,"state":6,"flags":80,"closed":0,"fan":100,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS reset to STANDBY 
+{"ms":407830,"state":2,"flags":0,"closed":0,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS closed before fault injection 
+{"ms":408830,"state":4,"flags":0,"closed":1,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS 8 replay 
+{"ms":409830,"state":6,"flags":80,"closed":0,"fan":100,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS reset to STANDBY 
+{"ms":414330,"state":2,"flags":0,"closed":0,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS closed before fault injection 
+{"ms":415330,"state":4,"flags":0,"closed":1,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS 8 invalid 
+{"ms":415830,"state":6,"flags":10,"closed":0,"fan":100,"balance":13,"tec":0,"rec":0,"can":0,"mv":[3400,1000,3400,3400]}
+PASS reset to STANDBY 
+{"ms":420330,"state":2,"flags":0,"closed":0,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS closed before fault injection 
+{"ms":421330,"state":4,"flags":0,"closed":1,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS 8 short 
+{"ms":421830,"state":6,"flags":16,"closed":0,"fan":100,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS reset to STANDBY 
+{"ms":426330,"state":2,"flags":0,"closed":0,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS closed before fault injection 
+{"ms":427330,"state":4,"flags":0,"closed":1,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS 8 sensor 
+{"ms":429330,"state":6,"flags":8,"closed":0,"fan":100,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+
+Acquisition interruption: no complete JSON record while waiting for STANDBY in round 8. The logger was reopened; rounds 8 through 10 were repeated on the same firmware.
+PASS establish initial latched fault 
+{"ms":499943,"state":6,"flags":7,"closed":0,"fan":100,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS reset to STANDBY 
+{"ms":504443,"state":2,"flags":0,"closed":0,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS precharge to closed 
+{"ms":505443,"state":4,"flags":0,"closed":1,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS 90% RH 
+{"ms":506443,"state":5,"flags":128,"closed":1,"fan":50,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS C2 balance mask 
+{"ms":507943,"state":5,"flags":32,"closed":1,"fan":0,"balance":2,"tec":0,"rec":0,"can":0,"mv":[3400,3510,3400,3400]}
+PASS C2 high fault 
+{"ms":515943,"state":6,"flags":1,"closed":0,"fan":100,"balance":2,"tec":0,"rec":0,"can":0,"mv":[3400,4300,3400,3400]}
+PASS unsafe RESET rejected 
+{"ms":516443,"state":6,"flags":1,"closed":0,"fan":100,"balance":2,"tec":0,"rec":0,"can":0,"mv":[3400,4300,3400,3400]}
+PASS reset to STANDBY 
+{"ms":520943,"state":2,"flags":0,"closed":0,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS C2 low fault 
+{"ms":527943,"state":6,"flags":2,"closed":0,"fan":100,"balance":13,"tec":0,"rec":0,"can":0,"mv":[3400,2740,3400,3400]}
+PASS reset to STANDBY 
+{"ms":532443,"state":2,"flags":0,"closed":0,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS 60 C fault 
+{"ms":532943,"state":6,"flags":4,"closed":0,"fan":100,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS reset to STANDBY 
+{"ms":537443,"state":2,"flags":0,"closed":0,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS closed before fault injection 
+{"ms":538443,"state":4,"flags":0,"closed":1,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS 8 missing 
+{"ms":539443,"state":6,"flags":16,"closed":0,"fan":100,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS reset to STANDBY 
+{"ms":543943,"state":2,"flags":0,"closed":0,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS closed before fault injection 
+{"ms":544943,"state":4,"flags":0,"closed":1,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS 8 crc 
+{"ms":545943,"state":6,"flags":80,"closed":0,"fan":100,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS reset to STANDBY 
+{"ms":550443,"state":2,"flags":0,"closed":0,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS closed before fault injection 
+{"ms":551443,"state":4,"flags":0,"closed":1,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS 8 replay 
+{"ms":552443,"state":6,"flags":80,"closed":0,"fan":100,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS reset to STANDBY 
+{"ms":558596,"state":2,"flags":0,"closed":0,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS closed before fault injection 
+{"ms":559596,"state":4,"flags":0,"closed":1,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS 8 invalid 
+{"ms":560096,"state":6,"flags":10,"closed":0,"fan":100,"balance":13,"tec":0,"rec":0,"can":0,"mv":[3400,1000,3400,3400]}
+PASS reset to STANDBY 
+{"ms":564596,"state":2,"flags":0,"closed":0,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS closed before fault injection 
+{"ms":565596,"state":4,"flags":0,"closed":1,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS 8 short 
+{"ms":566596,"state":6,"flags":16,"closed":0,"fan":100,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS reset to STANDBY 
+{"ms":571096,"state":2,"flags":0,"closed":0,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS closed before fault injection 
+{"ms":572096,"state":4,"flags":0,"closed":1,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS 8 sensor 
+{"ms":574096,"state":6,"flags":8,"closed":0,"fan":100,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS reset to STANDBY 
+{"ms":578596,"state":2,"flags":0,"closed":0,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS closed before fault injection 
+{"ms":579596,"state":4,"flags":0,"closed":1,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS 8 alarm 
+{"ms":580096,"state":6,"flags":8,"closed":0,"fan":100,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS reset to STANDBY 
+{"ms":584596,"state":2,"flags":0,"closed":0,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS closed before listen-only 
+{"ms":585596,"state":4,"flags":0,"closed":1,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS 8 listen-only, missing ACK {"ms":586596,"state":6,"flags":16,"closed":0,"fan":100,"balance":0,"tec":128,"rec":0,"c
+an":1,"mv":[3400,3400,3400,3400]}
+PASS reset to STANDBY 
+{"ms":591096,"state":2,"flags":0,"closed":0,"fan":0,"balance":0,"tec":75,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS closed before fault injection 
+{"ms":592096,"state":4,"flags":0,"closed":1,"fan":0,"balance":0,"tec":63,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS 9 missing 
+{"ms":593096,"state":6,"flags":16,"closed":0,"fan":100,"balance":0,"tec":51,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS reset to STANDBY 
+{"ms":597596,"state":2,"flags":0,"closed":0,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS closed before fault injection 
+{"ms":598596,"state":4,"flags":0,"closed":1,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS 9 crc 
+{"ms":599596,"state":6,"flags":80,"closed":0,"fan":100,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS reset to STANDBY 
+{"ms":604096,"state":2,"flags":0,"closed":0,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS closed before fault injection 
+{"ms":605096,"state":4,"flags":0,"closed":1,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS 9 replay 
+{"ms":606096,"state":6,"flags":80,"closed":0,"fan":100,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS reset to STANDBY 
+{"ms":610596,"state":2,"flags":0,"closed":0,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS closed before fault injection 
+{"ms":611596,"state":4,"flags":0,"closed":1,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS 9 invalid 
+{"ms":612096,"state":6,"flags":10,"closed":0,"fan":100,"balance":13,"tec":0,"rec":0,"can":0,"mv":[3400,1000,3400,3400]}
+PASS reset to STANDBY 
+{"ms":616596,"state":2,"flags":0,"closed":0,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS closed before fault injection 
+{"ms":617596,"state":4,"flags":0,"closed":1,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS 9 short 
+{"ms":618096,"state":6,"flags":16,"closed":0,"fan":100,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS reset to STANDBY 
+{"ms":622596,"state":2,"flags":0,"closed":0,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS closed before fault injection 
+{"ms":623596,"state":4,"flags":0,"closed":1,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS 9 sensor 
+{"ms":625096,"state":6,"flags":8,"closed":0,"fan":100,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS reset to STANDBY 
+{"ms":629596,"state":2,"flags":0,"closed":0,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS closed before fault injection 
+{"ms":630596,"state":4,"flags":0,"closed":1,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS 9 alarm 
+{"ms":631096,"state":6,"flags":8,"closed":0,"fan":100,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS reset to STANDBY 
+{"ms":635596,"state":2,"flags":0,"closed":0,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS closed before listen-only 
+{"ms":636596,"state":4,"flags":0,"closed":1,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS 9 listen-only, missing ACK {"ms":637596,"state":6,"flags":16,"closed":0,"fan":100,"balance":0,"tec":128,"rec":0,"c
+an":1,"mv":[3400,3400,3400,3400]}
+PASS reset to STANDBY 
+{"ms":642096,"state":2,"flags":0,"closed":0,"fan":0,"balance":0,"tec":75,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS closed before fault injection 
+{"ms":643096,"state":4,"flags":0,"closed":1,"fan":0,"balance":0,"tec":63,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS 10 missing 
+{"ms":644096,"state":6,"flags":16,"closed":0,"fan":100,"balance":0,"tec":51,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS reset to STANDBY 
+{"ms":648596,"state":2,"flags":0,"closed":0,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS closed before fault injection 
+{"ms":649596,"state":4,"flags":0,"closed":1,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS 10 crc 
+{"ms":650596,"state":6,"flags":80,"closed":0,"fan":100,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS reset to STANDBY 
+{"ms":655096,"state":2,"flags":0,"closed":0,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS closed before fault injection 
+{"ms":656096,"state":4,"flags":0,"closed":1,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS 10 replay 
+{"ms":657096,"state":6,"flags":80,"closed":0,"fan":100,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS reset to STANDBY 
+{"ms":661596,"state":2,"flags":0,"closed":0,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS closed before fault injection 
+{"ms":662596,"state":4,"flags":0,"closed":1,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS 10 invalid 
+{"ms":663096,"state":6,"flags":10,"closed":0,"fan":100,"balance":13,"tec":0,"rec":0,"can":0,"mv":[3400,1000,3400,3400]}
+PASS reset to STANDBY 
+{"ms":667596,"state":2,"flags":0,"closed":0,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS closed before fault injection 
+{"ms":668596,"state":4,"flags":0,"closed":1,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS 10 short 
+{"ms":669596,"state":6,"flags":16,"closed":0,"fan":100,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS reset to STANDBY 
+{"ms":674096,"state":2,"flags":0,"closed":0,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS closed before fault injection 
+{"ms":675096,"state":4,"flags":0,"closed":1,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS 10 sensor 
+{"ms":676596,"state":6,"flags":8,"closed":0,"fan":100,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS reset to STANDBY 
+{"ms":681096,"state":2,"flags":0,"closed":0,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS closed before fault injection 
+{"ms":682096,"state":4,"flags":0,"closed":1,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS 10 alarm 
+{"ms":682596,"state":6,"flags":8,"closed":0,"fan":100,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS reset to STANDBY 
+{"ms":687096,"state":2,"flags":0,"closed":0,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS closed before listen-only 
+{"ms":688096,"state":4,"flags":0,"closed":1,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS 10 listen-only, missing ACK {"ms":689096,"state":6,"flags":16,"closed":0,"fan":100,"balance":0,"tec":128,"rec":0,"
+can":1,"mv":[3400,3400,3400,3400]}
+PASS reset to STANDBY 
+{"ms":693596,"state":2,"flags":0,"closed":0,"fan":0,"balance":0,"tec":75,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}

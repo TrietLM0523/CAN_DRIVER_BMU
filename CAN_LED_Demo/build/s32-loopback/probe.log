@@ -1,0 +1,41 @@
+
+P&E GDB Server for Arm(R) devices, Version 8.34.00.00
+Copyright 2018, P&E Microcomputer Systems Inc, All rights reserved
+
+Loading library D:\Workspace\HUST\FPT_Automotive_Course\S32_VER3.4\eclipse\plugins\com.pemicro.debug.gdbjtag.pne_4.8.3.202012091622\win32\gdi\unit_ngs_arm_internal.dll ... Done.
+
+Command line arguments: -startserver -singlesession -interface=OPENSDA -port=0F784E04 -device=NXP_S32K1xx_S32K144F512M15 -serverport=7546 -speed=1000 
+Device selected is NXP_S32K1xx_S32K144F512M15
+User Specified Hardware Selection : Interface=OPENSDA and Port=0F784E04
+Connecting to target.
+OpenSDA detected - Flash Version 1.19 
+Device is NXP_S32K1xx_S32K144F512M15. 
+Mode is In-Circuit Debug. 
+
+(C)opyright 2012, P&E Microcomputer Systems, Inc. (www.pemicro.com)
+API version is 101
+
+TARGET XML PATH is D:\Workspace\HUST\FPT_Automotive_Course\S32_VER3.4\eclipse\plugins\com.pemicro.debug.gdbjtag.pne_4.8.3.202012091622\win32\gdi\P&E\supportFiles_ARM\target_v7m_vfp.xml
+USING FREERTOS CORTEX-M V7 (WITH FPU) DRIVERS
+Server 1 running on 127.0.0.1:7546
+Server 2 running on 127.0.0.1:7548
+Server 3 running on 127.0.0.1:7550
+Server 4 running on 127.0.0.1:7552
+Server 5 running on 127.0.0.1:7554
+Server 6 running on 127.0.0.1:7556
+Server 7 running on 127.0.0.1:7558
+Server 8 running on 127.0.0.1:7560
+Server 9 running on 127.0.0.1:7562
+Server 10 running on 127.0.0.1:7564
+All Servers Running
+Connection from "127.0.0.1" via 127.0.0.1. Connection from port "56521" to 7546
+Searching for FreeRTOS Kernel Symbols...
+rsp_qC - qSymbol: 707843757272656E74544342
+  pxCurrentTCB not found. FreeRTOS analysis not enabled.
+CPU reset by debugger.
+ 
+CPU reset by debugger.
+ 
+No breakpoints currently set. 
+Disconnected from "127.0.0.1" via 127.0.0.1. Disconnection by port "56521" from 7546
+Target Disconnected.

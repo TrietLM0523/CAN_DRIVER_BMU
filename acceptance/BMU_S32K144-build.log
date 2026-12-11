@@ -1,0 +1,151 @@
+﻿Create.
+Opening 'BMU_S32K144'.
+eclipsec.exe : Managed Build system manifest file error: Unable to resolve the superClass identifier 
+ghs.managedmake.arm64.executable.toolchain in the toolChain com.nxp.s32ds.cle.arm.mbs.arm64.ghs.toolchain.debug.
+At D:\Workspace\HUST\FPT_Automotive_Course\FPT_BMS\BMU_CAN_44\build_s32ds.ps1:30 char:1
++ & "$ide/eclipsec.exe" @options 2>&1 | Out-File -Encoding utf8 $log
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Managed Build s...oolchain.debug.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+
+Managed Build system manifest file error: Unable to resolve the superClass identifier 
+ghs.managedmake.arm64.executable.toolchain in the toolChain com.nxp.s32ds.cle.arm.mbs.arm64.ghs.toolchain.release.
+
+Managed Build system manifest file error: Unable to resolve the superClass identifier 
+ghs.managedmake.arm64.executable.toolchain in the toolChain com.nxp.s32ds.cle.arm.mbs.arm64.ghs.toolchain.debug.ram.
+
+Managed Build system manifest file error: Unable to resolve the superClass identifier 
+ghs.managedmake.arm64.executable.toolchain in the toolChain com.nxp.s32ds.cle.arm.mbs.arm64.ghs.toolchain.release.ram.
+
+Managed Build system manifest file error: Unable to resolve the superClass identifier 
+ghs.managedmake.arm64.static_library.toolchain in the toolChain 
+com.nxp.s32ds.cle.arm.mbs.arm64.ghs.toolchain.debug.lib.
+
+Managed Build system manifest file error: Unable to resolve the superClass identifier 
+ghs.managedmake.arm64.static_library.toolchain in the toolChain 
+com.nxp.s32ds.cle.arm.mbs.arm64.ghs.toolchain.release.lib.
+
+Managed Build system manifest file error: Unable to resolve the superClass identifier 
+ghs.managedmake.arm.executable.toolchain in the toolChain com.nxp.s32ds.cle.arm.mbs.ghs.toolchain.debug.
+
+Managed Build system manifest file error: Unable to resolve the superClass identifier 
+ghs.managedmake.arm.executable.toolchain in the toolChain com.nxp.s32ds.cle.arm.mbs.ghs.toolchain.release.
+
+Managed Build system manifest file error: Unable to resolve the superClass identifier 
+ghs.managedmake.arm.executable.toolchain in the toolChain com.nxp.s32ds.cle.arm.mbs.ghs.toolchain.debug.ram.
+
+Managed Build system manifest file error: Unable to resolve the superClass identifier 
+ghs.managedmake.arm.executable.toolchain in the toolChain com.nxp.s32ds.cle.arm.mbs.ghs.toolchain.release.ram.
+
+Managed Build system manifest file error: Unable to resolve the superClass identifier 
+ghs.managedmake.arm.static_library.toolchain in the toolChain com.nxp.s32ds.cle.arm.mbs.ghs.toolchain.debug.lib.
+
+Managed Build system manifest file error: Unable to resolve the superClass identifier 
+ghs.managedmake.arm.static_library.toolchain in the toolChain com.nxp.s32ds.cle.arm.mbs.ghs.toolchain.release.lib.
+
+!SESSION 2026-12-11 11:50:09.425 -----------------------------------------------
+eclipse.buildId=3.4.0.202012171340
+java.version=1.8.0_202
+java.vendor=Oracle Corporation
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=en_US
+Framework arguments:  -application org.eclipse.cdt.managedbuilder.core.headlessbuild -import D:\Workspace\HUST\FPT_Automotive_Course\FPT_BMS\S32_Projects\BMU_S32K144 -cleanBuild BMU_S32K144/Debug_FLASH
+Command-line arguments:  -os win32 -ws win32 -arch x86_64 -consoleLog -application org.eclipse.cdt.managedbuilder.core.headlessbuild -data C:\Users\Admin\AppData\Local\Temp\fpt-bms-s32-26bcf167-ea37-49dc-83eb-6bfc2fa27437\workspace -import D:\Workspace\HUST\FPT_Automotive_Course\FPT_BMS\S32_Projects\BMU_S32K144 -cleanBuild BMU_S32K144/Debug_FLASH
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-12-11 11:50:31.332
+!MESSAGE Indexed 'BMU_S32K144' (12 sources, 33 headers) in 0.724 sec: 1,895 declarations; 3,657 references; 17 unresolved inclusions; 0 syntax errors; 786 unresolved names (12%)
+11:50:31 **** Clean-only build of configuration Debug_FLASH for project BMU_S32K144 ****
+make -j20 clean 
+rm -rf ./*
+ 
+
+11:50:31 Build Finished. 0 errors, 0 warnings. (took 537ms)
+
+11:50:31 **** Clean-only build of configuration Debug_FLASH for project BMU_S32K144 ****
+make -j20 clean 
+make: *** No rule to make target 'clean'.  Stop.
+"make -j20 clean" terminated with exit code 2. Build might be incomplete.
+
+11:50:32 Build Failed. 1 errors, 0 warnings. (took 108ms)
+
+11:50:32 **** Build of configuration Debug_FLASH for project BMU_S32K144 ****
+make -j20 all 
+Building file: D:/Workspace/HUST/FPT_Automotive_Course/FPT_BMS/S32_Projects/S32K144_Button_RGB/Project_Settings/Startup_Code/startup.c
+Building file: D:/Workspace/HUST/FPT_Automotive_Course/FPT_BMS/S32_Projects/S32K144_Button_RGB/Project_Settings/Startup_Code/startup_S32K144.S
+Building file: D:/Workspace/HUST/FPT_Automotive_Course/FPT_BMS/S32_Projects/S32K144_Button_RGB/Project_Settings/Startup_Code/system_S32K144.c
+Invoking: Standard S32DS C Compiler
+Invoking: Standard S32DS Assembler
+arm-none-eabi-gcc "@Startup_Code/startup.args" -MMD -MP -MF"Startup_Code/startup.d" -MT"Startup_Code/startup.o" -o "Startup_Code/startup.o" "D:/Workspace/HUST/FPT_Automotive_Course/FPT_BMS/S32_Projects/S32K144_Button_RGB/Project_Settings/Startup_Code/startup.c"
+Invoking: Standard S32DS C Compiler
+arm-none-eabi-gcc "@Startup_Code/startup_S32K144.args" -o "Startup_Code/startup_S32K144.o" "D:/Workspace/HUST/FPT_Automotive_Course/FPT_BMS/S32_Projects/S32K144_Button_RGB/Project_Settings/Startup_Code/startup_S32K144.S"
+Building file: D:/Workspace/HUST/FPT_Automotive_Course/FPT_BMS/BMU_CAN_44/src/Board.c
+arm-none-eabi-gcc "@Startup_Code/system_S32K144.args" -MMD -MP -MF"Startup_Code/system_S32K144.d" -MT"Startup_Code/system_S32K144.o" -o "Startup_Code/system_S32K144.o" "D:/Workspace/HUST/FPT_Automotive_Course/FPT_BMS/S32_Projects/S32K144_Button_RGB/Project_Settings/Startup_Code/system_S32K144.c"
+Invoking: Standard S32DS C Compiler
+arm-none-eabi-gcc "@BMU_Driver/Board.args" -MMD -MP -MF"BMU_Driver/Board.d" -MT"BMU_Driver/Board.o" -o "BMU_Driver/Board.o" "D:/Workspace/HUST/FPT_Automotive_Course/FPT_BMS/BMU_CAN_44/src/Board.c"
+Building file: D:/Workspace/HUST/FPT_Automotive_Course/FPT_BMS/BMU_CAN_44/src/Can.c
+Building file: D:/Workspace/HUST/FPT_Automotive_Course/FPT_BMS/BMU_CAN_44/src/CanIf_Stub.c
+Building file: D:/Workspace/HUST/FPT_Automotive_Course/FPT_BMS/BMU_CAN_44/src/Can_Cfg.c
+Invoking: Standard S32DS C Compiler
+arm-none-eabi-gcc "@BMU_Driver/Can.args" -MMD -MP -MF"BMU_Driver/Can.d" -MT"BMU_Driver/Can.o" -o "BMU_Driver/Can.o" "D:/Workspace/HUST/FPT_Automotive_Course/FPT_BMS/BMU_CAN_44/src/Can.c"
+Invoking: Standard S32DS C Compiler
+Invoking: Standard S32DS C Compiler
+arm-none-eabi-gcc "@BMU_Driver/CanIf_Stub.args" -MMD -MP -MF"BMU_Driver/CanIf_Stub.d" -MT"BMU_Driver/CanIf_Stub.o" -o "BMU_Driver/CanIf_Stub.o" "D:/Workspace/HUST/FPT_Automotive_Course/FPT_BMS/BMU_CAN_44/src/CanIf_Stub.c"
+arm-none-eabi-gcc "@BMU_Driver/Can_Cfg.args" -MMD -MP -MF"BMU_Driver/Can_Cfg.d" -MT"BMU_Driver/Can_Cfg.o" -o "BMU_Driver/Can_Cfg.o" "D:/Workspace/HUST/FPT_Automotive_Course/FPT_BMS/BMU_CAN_44/src/Can_Cfg.c"
+Building file: D:/Workspace/HUST/FPT_Automotive_Course/FPT_BMS/BMU_CAN_44/src/Can_Ext.c
+Invoking: Standard S32DS C Compiler
+arm-none-eabi-gcc "@BMU_Driver/Can_Ext.args" -MMD -MP -MF"BMU_Driver/Can_Ext.d" -MT"BMU_Driver/Can_Ext.o" -o "BMU_Driver/Can_Ext.o" "D:/Workspace/HUST/FPT_Automotive_Course/FPT_BMS/BMU_CAN_44/src/Can_Ext.c"
+Building file: D:/Workspace/HUST/FPT_Automotive_Course/FPT_BMS/BMU_CAN_44/src/Can_FlexCan.c
+Building file: D:/Workspace/HUST/FPT_Automotive_Course/FPT_BMS/BMU_CAN_44/src/Det.c
+Invoking: Standard S32DS C Compiler
+arm-none-eabi-gcc "@BMU_Driver/Can_FlexCan.args" -MMD -MP -MF"BMU_Driver/Can_FlexCan.d" -MT"BMU_Driver/Can_FlexCan.o" -o "BMU_Driver/Can_FlexCan.o" "D:/Workspace/HUST/FPT_Automotive_Course/FPT_BMS/BMU_CAN_44/src/Can_FlexCan.c"
+Invoking: Standard S32DS C Compiler
+arm-none-eabi-gcc "@BMU_Driver/Det.args" -MMD -MP -MF"BMU_Driver/Det.d" -MT"BMU_Driver/Det.o" -o "BMU_Driver/Det.o" "D:/Workspace/HUST/FPT_Automotive_Course/FPT_BMS/BMU_CAN_44/src/Det.c"
+Building file: D:/Workspace/HUST/FPT_Automotive_Course/FPT_BMS/CAN_LED_Demo/s32k144/console.c
+Invoking: Standard S32DS C Compiler
+arm-none-eabi-gcc "@Application/console.args" -MMD -MP -MF"Application/console.d" -MT"Application/console.o" -o "Application/console.o" "D:/Workspace/HUST/FPT_Automotive_Course/FPT_BMS/CAN_LED_Demo/s32k144/console.c"
+Building file: D:/Workspace/HUST/FPT_Automotive_Course/FPT_BMS/CAN_LED_Demo/s32k144/protection.c
+Building file: D:/Workspace/HUST/FPT_Automotive_Course/FPT_BMS/CAN_LED_Demo/s32k144/temperature.c
+Invoking: Standard S32DS C Compiler
+arm-none-eabi-gcc "@Application/protection.args" -MMD -MP -MF"Application/protection.d" -MT"Application/protection.o" -o "Application/protection.o" "D:/Workspace/HUST/FPT_Automotive_Course/FPT_BMS/CAN_LED_Demo/s32k144/protection.c"
+Invoking: Standard S32DS C Compiler
+arm-none-eabi-gcc "@Application/temperature.args" -MMD -MP -MF"Application/temperature.d" -MT"Application/temperature.o" -o "Application/temperature.o" "D:/Workspace/HUST/FPT_Automotive_Course/FPT_BMS/CAN_LED_Demo/s32k144/temperature.c"
+Finished building: D:/Workspace/HUST/FPT_Automotive_Course/FPT_BMS/BMU_CAN_44/src/Can_Cfg.c
+Finished building: D:/Workspace/HUST/FPT_Automotive_Course/FPT_BMS/S32_Projects/S32K144_Button_RGB/Project_Settings/Startup_Code/startup_S32K144.S
+Finished building: D:/Workspace/HUST/FPT_Automotive_Course/FPT_BMS/BMU_CAN_44/src/CanIf_Stub.c
+ 
+Finished building: D:/Workspace/HUST/FPT_Automotive_Course/FPT_BMS/S32_Projects/S32K144_Button_RGB/Project_Settings/Startup_Code/startup.c
+ 
+Finished building: D:/Workspace/HUST/FPT_Automotive_Course/FPT_BMS/S32_Projects/S32K144_Button_RGB/Project_Settings/Startup_Code/system_S32K144.c
+Finished building: D:/Workspace/HUST/FPT_Automotive_Course/FPT_BMS/BMU_CAN_44/src/Board.c
+ 
+ 
+ 
+Finished building: D:/Workspace/HUST/FPT_Automotive_Course/FPT_BMS/CAN_LED_Demo/s32k144/protection.c
+Finished building: D:/Workspace/HUST/FPT_Automotive_Course/FPT_BMS/CAN_LED_Demo/s32k144/console.c
+Finished building: D:/Workspace/HUST/FPT_Automotive_Course/FPT_BMS/BMU_CAN_44/src/Can_FlexCan.c
+ 
+ 
+ 
+Finished building: D:/Workspace/HUST/FPT_Automotive_Course/FPT_BMS/BMU_CAN_44/src/Can_Ext.c
+Finished building: D:/Workspace/HUST/FPT_Automotive_Course/FPT_BMS/CAN_LED_Demo/s32k144/temperature.c
+Finished building: D:/Workspace/HUST/FPT_Automotive_Course/FPT_BMS/BMU_CAN_44/src/Can.c
+ 
+ 
+ 
+ 
+Finished building: D:/Workspace/HUST/FPT_Automotive_Course/FPT_BMS/BMU_CAN_44/src/Det.c
+ 
+Building target: BMU_S32K144.elf
+Invoking: Standard S32DS C Linker
+arm-none-eabi-gcc -o "BMU_S32K144.elf" "@BMU_S32K144.args"  
+Finished building target: BMU_S32K144.elf
+ 
+Invoking: Standard S32DS Print Size
+arm-none-eabi-size --format=berkeley BMU_S32K144.elf
+   text	   data	    bss	    dec	    hex	filename
+  31000	   2492	   3696	  37188	   9144	BMU_S32K144.elf
+Finished building: BMU_S32K144.siz
+ 
+
+11:50:34 Build Finished. 0 errors, 0 warnings. (took 1s.697ms)
+

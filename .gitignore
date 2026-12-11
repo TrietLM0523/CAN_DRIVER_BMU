@@ -1,8 +1,20 @@
-# Keep the three acceptance logs linked at the start of NGHIEM_THU_TV1.md.
-/build/*
-!/build/host.log
-!/build/loopback-board.log
-!/build/bmu-board.log
-
+@'
+.metadata/
 __pycache__/
 *.pyc
+**/Debug/*
+!**/Debug/*.elf
+!**/Debug/objects.list
+**/Debug_FLASH/*
+!**/Debug_FLASH/*.elf
+Release/
+Release_FLASH/
+'@ | Set-Content -LiteralPath '.gitignore' -Encoding ascii
+
+git add -A
+
+# Giu bo bang chung nghiem thu va phien bao cao PC hien co
+git add -f -- BMU_CAN_44/build BMS_PC/runs/20261211-104835-46xq25k1
+
+git diff --cached --stat | Select-Object -Last 1
+git ls-files -- BMU_CAN_44/src/Can.c BMS_PC/bms_pc.py S32_Projects/BMU_S32K144/.project STM32_Projects/STM32_LED_CAN/.project

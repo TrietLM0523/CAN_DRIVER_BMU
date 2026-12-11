@@ -1,0 +1,23 @@
+S32K144EVB via PEmicro OpenSDA, 2026-12-08
+0x0000045c in __do_global_dtors_aux ()
+Loading section .interrupts, size 0x400 lma 0x0
+Loading section .flash_config, size 0x10 lma 0x400
+Loading section .text, size 0x1fc8 lma 0x410
+Loading section .ARM, size 0x8 lma 0x23d8
+Loading section .init_array, size 0x8 lma 0x23e0
+Loading section .fini_array, size 0x4 lma 0x23e8
+Loading section .data, size 0x42c lma 0x23ec
+Start address 0x528, load size 10264
+Transfer rate: 2 KB/sec, 733 bytes/write.
+Command Executed successfully: reset
+
+Programmed.
+Checksum Verification Successful. (Cumulative CRC-16=$8DAF)
+Verified 7/7 ELF load sections, 10264 bytes, through address 0x2817
+
+RAM snapshot after flash and reset
+Reset_Handler () at D:\Workspace\HUST\FPT_Automotive_Course\S32_VER3.4\Workspace\S32K144_Button_RGB\Project_Settings\Startup_Code\startup_S32K144.S:314
+314	    cpsid   i               /* Mask interrupts */
+$1 = {mode = CAN_CS_STARTED, lastRxMs = 22176, rxCount = 45, txConfirmed = 224, busOff = 0, temperatureCentiC = 2303, sensorStatus = 0 '\000', lastCounter = 12 '\f', warning = 0 '\000', color = BOARD_RGB_BLUE}
+$2 = 22269
+

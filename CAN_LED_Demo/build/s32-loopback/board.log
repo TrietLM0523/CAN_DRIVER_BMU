@@ -1,0 +1,20 @@
+0x00000528 in ?? ()
+Command Executed successfully: reset
+Loading section .interrupts, size 0x400 lma 0x1fff8000
+Loading section .text, size 0x1ef8 lma 0x1fff8400
+Loading section .ARM, size 0x8 lma 0x1fffa2f8
+Loading section .init_array, size 0x8 lma 0x1fffa300
+Loading section .fini_array, size 0x4 lma 0x1fffa308
+Loading section .data, size 0x42c lma 0x20000000
+Start address 0x1fff8518, load size 10040
+Transfer rate: 56 KB/sec, 772 bytes/write.
+Hardware assisted breakpoint 1 at 0x1fff9ec0: file D:\Workspace\HUST\FPT_Automotive_Course\CAN_LED_Demo\tests\s32_loopback.c, line 26.
+
+Temporary breakpoint 1, LedTestFinished () at D:\Workspace\HUST\FPT_Automotive_Course\CAN_LED_Demo\tests\s32_loopback.c:26
+26	    for (;;) __asm volatile ("wfi");
+$1 = {mode = CAN_CS_STARTED, rxCount = 4, txConfirmed = 4, replyDropped = 0, busOff = 0, lastRxId = 272, lastDlc = 1 '\001', lastByte = 255 'ÿ', lastConfirmedHandle = 255 'ÿ', color = BOARD_RGB_RED}
+$2 = {0x8000, 0x10000, 0x10000, 0x10000, 0x1, 0x8000}
+$3 = 0
+Ready RGB pins = 0x18001, idle RGB pins = 0
+LED loopback checks passed = 1
+Command Executed successfully: reset

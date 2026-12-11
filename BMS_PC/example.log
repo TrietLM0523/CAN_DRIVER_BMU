@@ -1,0 +1,8 @@
+Trích 7 mẫu của hai board ngày 10/12/2026 từ CAN_LED_Demo/build/s32-temperature/four-cell-hil.log; các khoảng giữa mẫu đã được lược bớt.
+PASS reset to STANDBY {"ms":6330,"state":2,"flags":0,"closed":0,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS precharge to closed {"ms":7330,"state":4,"flags":0,"closed":1,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS C2 balance mask {"ms":9830,"state":5,"flags":32,"closed":1,"fan":0,"balance":2,"tec":0,"rec":0,"can":0,"mv":[3400,3510,3400,3400]}
+PASS C2 high fault {"ms":17830,"state":6,"flags":1,"closed":0,"fan":100,"balance":2,"tec":0,"rec":0,"can":0,"mv":[3400,4300,3400,3400]}
+PASS unsafe RESET rejected {"ms":18330,"state":6,"flags":1,"closed":0,"fan":100,"balance":2,"tec":0,"rec":0,"can":0,"mv":[3400,4300,3400,3400]}
+PASS reset to STANDBY {"ms":22830,"state":2,"flags":0,"closed":0,"fan":0,"balance":0,"tec":0,"rec":0,"can":0,"mv":[3400,3400,3400,3400]}
+PASS 1 listen-only, missing ACK {"ms":85830,"state":6,"flags":16,"closed":0,"fan":100,"balance":0,"tec":128,"rec":0,"can":1,"mv":[3400,3400,3400,3400]}

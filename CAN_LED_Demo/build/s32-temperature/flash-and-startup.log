@@ -1,0 +1,17 @@
+﻿Reset_Handler () at D:\Workspace\HUST\FPT_Automotive_Course\S32_VER3.4\Workspace\S32K144_Button_RGB\Project_Settings\Startup_Code\startup_S32K144.S:314
+314	    cpsid   i               /* Mask interrupts */
+Loading section .interrupts, size 0x400 lma 0x0
+Loading section .flash_config, size 0x10 lma 0x400
+Loading section .text, size 0x81b4 lma 0x410
+Loading section .ARM, size 0x8 lma 0x85c4
+Loading section .init_array, size 0x8 lma 0x85cc
+Loading section .fini_array, size 0x4 lma 0x85d4
+Loading section .data, size 0x9b0 lma 0x85d8
+Start address 0x528, load size 36744
+Transfer rate: 22 KB/sec, 942 bytes/write.
+Command Executed successfully: reset
+
+PASS 7 sections, 36744 bytes verified on 0F784E04
+6a22beb11881085566441fa30af94d3635630ed64e4304f8074ba5547479e404  D:\Workspace\HUST\FPT_Automotive_Course\CAN_LED_Demo\build\s32-temperature\s32-temperature.elf
+I01 STANDBY: {'ms': 500, 'state': 2, 'flags': 0, 'closed': 0, 'fan': 0, 'balance': 0, 'tec': 0, 'rec': 0, 'can': 0, 'mv': [3400, 3400, 3400, 3400]}
+I02 START to ACTIVE observed by PC: 601.6 ms {'ms': 1117, 'state': 4, 'flags': 0, 'closed': 1, 'fan': 0, 'balance': 0, 'tec': 0, 'rec': 0, 'can': 0, 'mv': [3400, 3400, 3400, 3400]}

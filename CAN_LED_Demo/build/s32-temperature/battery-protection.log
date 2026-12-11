@@ -1,0 +1,43 @@
+2026-12-08 | S32K144EVB / STM32F103 / real CAN bus 500 kbit/s
+Build STM32: STM32CubeIDE headless-build.bat -data <temp> -import STM32_Projects/STM32_LED_CAN -cleanBuild STM32_LED_CAN/Debug
+16:03:13 Build Finished. 0 errors, 0 warnings. (took 1s.449ms)
+Flash STM32: STM32_Programmer_CLI -c port=SWD freq=1000 mode=UR reset=HWrst -d STM32_Projects/STM32_LED_CAN/Debug/STM32_LED_CAN.elf -v -rst
+Download verified successfully
+Build S32: python CAN_LED_Demo/build.py s32-temperature
+Flash S32: PEmicro OpenSDA, GDB load + flash readback
+Checksum Verification Successful. (Cumulative CRC-16=$579A)
+PASS S32 flash readback 13364
+STM32_Projects\STM32_LED_CAN\Debug\STM32_LED_CAN.elf SHA256 b6104487ea786dd34bdf7a521ca6267f8a79b3b8e24e522dff8dfded5b2a7d92
+CAN_LED_Demo\build\s32-temperature\s32-temperature.elf SHA256 9381c3c1cf16cb7c674675f1d6b06529ce20c93904d14cb6e95758a99b5a8814
+
+Host tests: gcc -std=c11 -Wall -Wextra -Werror -ISTM32_Projects/STM32_LED_CAN/Core/Inc CAN_LED_Demo/tests/test_protection.c CAN_LED_Demo/s32k144/protection.c -o <temp>/bms-protection-test.exe
+PASS voltage boundaries, hysteresis, imbalance, U20, low voltage, latch, buttons, timeout, E2E, temperature and sensor faults
+PASS: 0x110 known-byte and CRC vector; all 4096 codes in each cell position.
+
+Real bus: STM32 CELL stimulus, STM32 reading validated BMU response 0x200:
+Physical resistor branches
+STM via SWD: fresh=1 state=2 flags=0x20 cells=(3125, 3125, 3660, 3663) CAN=0x200 DLC=8 data=02 20 00 00 00 00 0d fa count=1104
+RAM stimulus mode 1
+STM via SWD: fresh=1 state=2 flags=0x20 cells=(3400, 3730, 3400, 3400) CAN=0x200 DLC=8 data=02 20 00 00 00 00 04 0f count=1140
+STM via SWD: fresh=1 state=6 flags=0x01 cells=(3400, 4300, 3400, 3400) CAN=0x200 DLC=8 data=06 01 00 00 00 00 0b b3 count=1207
+Balanced 3400 mV; fault still latched
+STM via SWD: fresh=1 state=6 flags=0x01 cells=(3400, 3400, 3400, 3400) CAN=0x200 DLC=8 data=06 01 00 00 00 00 06 32 count=1247
+STM via SWD: fresh=1 state=2 flags=0x00 cells=(3400, 3400, 3400, 3400) CAN=0x200 DLC=8 data=02 00 00 00 00 00 03 74 count=1272
+RAM stimulus mode 2
+STM via SWD: fresh=1 state=2 flags=0x20 cells=(3400, 3070, 3400, 3400) CAN=0x200 DLC=8 data=02 20 00 00 00 00 09 8e count=1308
+STM via SWD: fresh=1 state=6 flags=0x02 cells=(3400, 2500, 3400, 3400) CAN=0x200 DLC=8 data=06 02 00 00 00 00 01 ab count=1375
+Balanced 3400 mV; fault still latched
+STM via SWD: fresh=1 state=6 flags=0x02 cells=(3400, 3400, 3400, 3400) CAN=0x200 DLC=8 data=06 02 00 00 00 00 0a 64 count=1414
+STM via SWD: fresh=1 state=2 flags=0x00 cells=(3400, 3400, 3400, 3400) CAN=0x200 DLC=8 data=02 00 00 00 00 00 03 74 count=1439
+STM via SWD: fresh=1 state=2 flags=0x20 cells=(3127, 3127, 3660, 3660) CAN=0x200 DLC=8 data=02 20 00 00 00 00 01 66 count=1452
+
+S32 live firmware: start/reset button events injected after debounce in GDB; no mechanical button press. LED mask is active-low PDOR after Board_SetRgb.
+ACTIVE state=4 contactor=1 min=3400 max=3400
+TRIP before state machine: t=9236 C2=4270 flags=1
+TRIPPED state=6 closed=0 flags=01 ledmask=08000
+EARLY RESET state=6 safeAge=0
+RESET after 2s state=2 closed=0 latched=00
+
+Final ADC mode, CAN and OLED framebuffer:
+STM via SWD: fresh=1 state=2 flags=0x20 cells=(3125, 3126, 3660, 3660) CAN=0x200 DLC=8 data=02 20 00 00 00 00 00 7b count=3505
+OLED acknowledged framebuffer: ['WARNING BALANCE', 'ADC  SIM RELAY OPEN']

@@ -1,0 +1,24 @@
+Two real boards, 500 kbit/s. Boundary values and missing ENV frames were injected via debugger in STM32 RAM.
+Real sensor centiC=2859 RH=6621 crcErrors=0
+Ambient: flag=0x04 oled=1 phase=4 initialized=1 count=18 id=0x200 dlc=8 tick=1500
+27.99: flag=0x00 oled=0 phase=4 initialized=1 count=23 id=0x200 dlc=8 tick=2000
+28.00: flag=0x00 oled=0 phase=4 initialized=1 count=28 id=0x200 dlc=8 tick=2500
+28.01: flag=0x04 oled=1 phase=4 initialized=1 count=33 id=0x200 dlc=8 tick=3000
+Sensor fault: flag=0x08 oled=1 phase=4 initialized=1 count=38 id=0x200 dlc=8 tick=3500
+No 0x120: flag=0x10 oled=1 phase=4 initialized=1 count=69 id=0x200 dlc=8 tick=6000
+Recovered 27.75: flag=0x00 oled=0 phase=4 initialized=1 count=76 id=0x200 dlc=8 tick=6500
+Restored live sensor centiC=2795: flag=0x00 oled=0 phase=4 initialized=1 count=83 id=0x200 dlc=8 tick=7000
+RX 0x120 centiC=2799 flags=0x00 gpio=0x00001 ticks=2986
+RX 0x120 centiC=2800 flags=0x00 gpio=0x00001 ticks=3471
+RX 0x120 centiC=2801 flags=0x04 gpio=0x08000 ticks=3936
+Hot blink off flags=0x04 gpio=0x00000 tick=4186
+Red on again flags=0x08 gpio=0x08000 tick=4256
+OLED_IDLE, initialization ACKed and rendered pages 4..5 match the glyphs WARNING (256 bytes).
+Before silence: fresh=1 remote=0 OLED_WARNING=0
+Missing 0x200: ageMs=500 fresh=0 remote=0 OLED_WARNING=1 OLEDphase=4 initialized=1
+Heartbeat restored: ageMs=68 fresh=1 remote=0 OLED_WARNING=0
+HOT off: active=0x00000 tick=2691
+HOT on: active=0x08000 tick=2941
+Lost ENV: ageMs=1505 flag=0x10 active=0x08000
+Lost ENV stable: ageMs=2105 flag=0x10 active=0x08000
+Restored real sensors: centiC=2636 RH=6497 status=1 receivedId=0x200 counter=51 flags=0x00 OLEDwarning=0 OLEDphase=4

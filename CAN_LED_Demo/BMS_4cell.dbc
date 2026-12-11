@@ -1,0 +1,73 @@
+VERSION "Four-cell BMU/CMU demo"
+
+NS_ :
+    CM_
+    BA_DEF_
+    BA_
+    VAL_
+
+BS_:
+
+BU_: BMU CMU
+
+BO_ 80 CMU_Alarm: 8 CMU
+ SG_ Reasons : 0|8@1+ (1,0) [0|255] "" BMU
+ SG_ Counter : 48|8@1+ (1,0) [0|14] "" BMU
+ SG_ CRC8 : 56|8@1+ (1,0) [0|255] "" BMU
+
+BO_ 272 CMU_CellVolt: 8 CMU
+ SG_ C1 : 7|12@0+ (1,1000) [1000|5095] "mV" BMU
+ SG_ C2 : 11|12@0+ (1,1000) [1000|5095] "mV" BMU
+ SG_ C3 : 31|12@0+ (1,1000) [1000|5095] "mV" BMU
+ SG_ C4 : 35|12@0+ (1,1000) [1000|5095] "mV" BMU
+ SG_ Counter : 48|8@1+ (1,0) [0|14] "" BMU
+ SG_ CRC8 : 56|8@1+ (1,0) [0|255] "" BMU
+
+BO_ 288 CMU_Env: 8 CMU
+ SG_ Temperature : 7|16@0- (0.01,0) [-40|125] "degC" BMU
+ SG_ Humidity : 23|16@0+ (0.01,0) [0|100] "%" BMU
+ SG_ SensorStatus : 32|8@1+ (1,0) [0|2] "" BMU
+ SG_ SensorCrcErrors : 40|8@1+ (1,0) [0|255] "" BMU
+ SG_ Counter : 48|8@1+ (1,0) [0|14] "" BMU
+ SG_ CRC8 : 56|8@1+ (1,0) [0|255] "" BMU
+
+BO_ 512 BMU_Status: 8 BMU
+ SG_ State : 0|8@1+ (1,0) [0|6] "" CMU
+ SG_ Flags : 8|8@1+ (1,0) [0|255] "" CMU
+ SG_ SOC : 16|8@1+ (1,0) [0|255] "" CMU
+ SG_ FanDemand : 24|8@1+ (1,0) [0|100] "%" CMU
+ SG_ TEC : 32|8@1+ (1,0) [0|255] "" CMU
+ SG_ REC : 40|8@1+ (1,0) [0|255] "" CMU
+ SG_ Counter : 48|8@1+ (1,0) [0|14] "" CMU
+ SG_ CRC8 : 56|8@1+ (1,0) [0|255] "" CMU
+
+BO_ 528 BMU_Cmd: 8 BMU
+ SG_ BalanceMask : 0|4@1+ (1,0) [0|15] "" CMU
+ SG_ Command : 8|8@1+ (1,0) [0|255] "" CMU
+ SG_ Counter : 48|8@1+ (1,0) [0|14] "" CMU
+ SG_ CRC8 : 56|8@1+ (1,0) [0|255] "" CMU
+
+BO_ 768 CMU_Info: 8 CMU
+ SG_ InfoByte0 : 0|8@1+ (1,0) [0|255] "" BMU
+ SG_ CellCount : 24|8@1+ (1,0) [0|4] "" BMU
+ SG_ SensorCode : 32|8@1+ (1,0) [0|255] "" BMU
+
+BO_ 2016 TEST_Req: 8 CMU
+ SG_ Token : 0|32@1+ (1,0) [0|4294967295] "" BMU
+ SG_ Tick : 32|32@1+ (1,0) [0|4294967295] "ms" BMU
+
+BO_ 2024 TEST_Resp: 8 BMU
+ SG_ Token : 0|32@1+ (1,0) [0|4294967295] "" CMU
+ SG_ Tick : 32|32@1+ (1,0) [0|4294967295] "ms" CMU
+
+CM_ BO_ 768 "BMU requests with a standard RTR 0x300, DLC 0. This definition describes the CMU data response.";
+CM_ SG_ 512 Flags "Bits 0..7: high voltage, low voltage, heat, sensor, CAN timeout, imbalance, E2E, condensation.";
+CM_ SG_ 528 BalanceMask "Bits 0..3: C1..C4. Zero when the simulated contactor is open.";
+VAL_ 512 State 0 "INIT" 1 "SELF_CHECK" 2 "STANDBY" 3 "PRECHARGE" 4 "ACTIVE" 5 "WARNING" 6 "FAULT";
+VAL_ 512 SOC 255 "Unavailable";
+VAL_ 288 SensorStatus 0 "OK" 1 "MissingOrInvalid" 2 "CRCError";
+BA_DEF_ BO_ "GenMsgCycleTime" INT 0 65535;
+BA_ "GenMsgCycleTime" BO_ 272 100;
+BA_ "GenMsgCycleTime" BO_ 288 500;
+BA_ "GenMsgCycleTime" BO_ 512 100;
+BA_ "GenMsgCycleTime" BO_ 528 500;
