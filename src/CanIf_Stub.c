@@ -1,7 +1,8 @@
 #include "CanIf_Can.h"
 #include <stddef.h>
 
-/* Single controller routing. Rx PDU index equals the HRH in the BMS matrix. */
+/* Standalone driver tests use trace callbacks; the full BMU supplies its own. */
+#ifndef CANIF_APPLICATION_CALLBACKS
 volatile CanIf_TraceType CanIf_Trace;
 static const uint8 minDlc[] = {3u, 8u, 8u, 8u, 8u};
 
@@ -38,6 +39,8 @@ void CanIf_ControllerModeIndication(uint8 controller, Can_ControllerStateType mo
         ++CanIf_Trace.modeCount;
     }
 }
+#endif
+
 Std_ReturnType CanIf_Transmit(PduIdType id, const PduInfoType *info)
 {
     if (id < 5u || id > 7u || info == NULL || info->SduLength != 8u) return E_NOT_OK;

@@ -1,13 +1,14 @@
 """Clean compile/link the TV1 project and Unity variants with the team's S32DS tools."""
 from pathlib import Path
 import argparse
+import os
 import subprocess
 import sys
 
 driver = Path(__file__).resolve().parent
 root = driver.parent
-s32 = root / 'S32_VER3.4'
-project = s32 / 'Workspace/S32K144_Button_RGB'
+s32 = Path(os.environ.get('S32DS_HOME', root.parent / 'S32_VER3.4'))
+project = root / 'S32_Projects/S32K144_Button_RGB'
 toolroot = s32 / 'S32DS/build_tools/gcc_v6.3/gcc-6.3-arm32-eabi'
 gcc = toolroot / 'bin/arm-none-eabi-gcc.exe'
 out = driver / 'build'
@@ -38,7 +39,8 @@ def build_target(name):
     folder.mkdir(exist_ok=True)
     with (folder/'build.log').open('w',encoding='utf-8') as log:
         objects = []
-        loop = name == 'loopback'
+        ram = name == 'loopback-ram'
+        loop = ram or name == 'loopback'
         inputs = [startup/'startup_S32K144.S', startup/'startup.c', startup/'system_S32K144.c',
                   *sources, *(suite if loop else [project/'src/main.c'])]
         elf = folder/(name+'.elf')
@@ -47,11 +49,13 @@ def build_target(name):
         run(log,[gcc,'--version'])
         for src in inputs:
             obj = folder/(src.stem+'.o')
-            options = ['-g3','-DSTART_FROM_FLASH','-I'+str(project/'include')] if src.suffix=='.S' else common
+            options = (['-g3', '-I'+str(project/'include')] + ([] if ram else ['-DSTART_FROM_FLASH'])
+                       if src.suffix=='.S' else common)
             run(log,[gcc,*cpu,*runtime,*options,'-DCPU_S32K144HFT0VLLT',
                      *(unit+['-DCAN_TARGET_TEST'] if loop else []),'-c',src,'-o',obj])
             objects.append(obj)
-        run(log,[gcc,*cpu,*runtime,'-T',script,'-Wl,-Map,'+str(elf.with_suffix('.map')),
+        linker = script.with_name('S32K144_64_ram.ld') if ram else script
+        run(log,[gcc,*cpu,*runtime,'-T',linker,'-Wl,-Map,'+str(elf.with_suffix('.map')),
                  '-n','-o',elf,*objects])
         print(run(log,[gcc.with_name('arm-none-eabi-size.exe'),elf]).strip())
         symbols = run(log,[gcc.with_name('arm-none-eabi-nm.exe'),'-n',elf])
@@ -77,9 +81,9 @@ def host():
 
 if __name__ == '__main__':
     p=argparse.ArgumentParser()
-    p.add_argument('target',choices=['all','bmu','loopback','host','peer'],default='all',nargs='?')
+    p.add_argument('target',choices=['all','bmu','loopback','loopback-ram','host','peer'],default='all',nargs='?')
     target=p.parse_args().target
-    for name in ('bmu','loopback','host','peer'):
+    for name in (('loopback-ram',) if target == 'loopback-ram' else ('bmu','loopback','host','peer')):
         if target not in ('all',name): continue
         if name=='host': host()
         elif name=='peer':

@@ -18,16 +18,11 @@ Driver CAN của TV1 cho BMU trong dự án FPT BMS. Driver sử dụng FlexCAN0
 Lấy thêm project ứng dụng từ workspace FPT BMS. Nếu clone repo với tên `CAN_DRIVER_BMU`, hãy đặt thư mục clone thành **`BMU_CAN_44`** trong bố cục dưới đây. Project gốc tìm driver bằng đường dẫn tương đối.
 
 ```text
-FPT_Automotive_Course/
-├── BMU_CAN_44/                         ← repo này
-└── S32_VER3.4/
-    └── Workspace/
-        └── S32K144_Button_RGB/         ← project mở trong S32DS
-            ├── .project
-            ├── .cproject
-            ├── include/S32K144.h
-            ├── src/main.c
-            └── Project_Settings/       ← startup, linker script, cấu hình debug
+FPT_BMS/
+├── BMU_CAN_44/
+└── S32_Projects/
+    ├── BMU_S32K144/             ← ứng dụng bốn cell
+    └── S32K144_Button_RGB/       ← ví dụ driver, startup và device header
 ```
 
 1. Mở **S32 Design Studio 3.4**. Nếu project chưa có trong IDE, chọn **File → Import → General → Existing Projects into Workspace**, trỏ đến `S32K144_Button_RGB` và bỏ chọn **Copy projects into workspace**.
@@ -37,7 +32,7 @@ FPT_Automotive_Course/
 
 **Một lượt chạy của firmware gốc.** Trong `main.c`, BMU khởi tạo RGB, gọi `Can_Init(&Can_ConfigSets[0])`, kiểm tra controller ở `STOPPED` rồi yêu cầu `STARTED`. SysTick tăng bộ đếm mỗi 1 ms. Vòng lặp chính gọi `Sched_Run()` cho từng tick và yêu cầu gửi một RTR `0x300` lúc khởi động. Scheduler xử lý Read/Write mỗi 5 ms, BusOff/Mode mỗi 10 ms, phát `0x200` mỗi 100 ms và `0x210` mỗi 500 ms. Lịch phát, LED và thời điểm thử restart sau bus-off là hành vi ứng dụng BMU. [Bmu_Sched.c](src/Bmu_Sched.c)
 
-**Build bằng PowerShell trong workspace của nhóm.** Chạy từ `FPT_Automotive_Course`. Script target dùng bản cài tại `S32_VER3.4/eclipse` và `S32_VER3.4/S32DS/build_tools`. Bài test host dùng Python, GCC và `nm` trong PATH, cùng device header của project S32K144. Nếu bố cục bản cài khác, chỉnh đường dẫn trong script tương ứng hoặc build target từ IDE. [build_s32ds.ps1](build_s32ds.ps1) · [verify.py](verify.py)
+**Build bằng PowerShell trong workspace của nhóm.** Chạy từ `FPT_BMS`. Script target dùng bản cài tại `S32_VER3.4/eclipse` và `S32_VER3.4/S32DS/build_tools`. Bài test host dùng Python, GCC và `nm` trong PATH, cùng device header của project S32K144. Nếu đặt bản cài ở nơi khác, đặt biến môi trường S32DS_HOME trỏ đến thư mục cài S32DS 3.4 hoặc build trong IDE. [build_s32ds.ps1](build_s32ds.ps1) · [verify.py](verify.py)
 
 ```powershell
 # Chạy Unity trên máy phát triển
